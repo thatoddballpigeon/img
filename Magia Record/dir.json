@@ -15,12 +15,12 @@
       "personality": "Courageous",
       "archetype": "Healer",
       "stats": {
-        "physical": 5,
-        "mental": 6,
-        "stamina": 7,
+        "physical": 4,
+        "mental": 5,
+        "stamina": 6,
         "charisma": 7,
         "temper": 3,
-        "luck": 4
+        "luck": 5
       },
       "traits": [
         0.85,
@@ -31,6 +31,154 @@
         -0.8,
         0.75,
         -0.35
+      ],
+      "disableShowmances": false,
+      "attractedTo": [
+        "Female"
+      ]
+    },
+    {
+      "file": "Yachiyo Nanami.png",
+      "name": [
+        "Yachiyo",
+        "",
+        "Nanami"
+      ],
+      "gender": "Female",
+      "age": 19,
+      "hometown": "Kamihama City",
+      "occupation": "Model / College Student",
+      "quote": "You can't survive in this house relying on luck alone.",
+      "personality": "Stoic",
+      "archetype": "Veteran",
+      "stats": {
+        "physical": 7,
+        "mental": 7,
+        "stamina": 7,
+        "charisma": 5,
+        "temper": 2,
+        "luck": 2
+      },
+      "traits": [
+        0.15,
+        0.85,
+        0.65,
+        0.45,
+        0.85,
+        0.2,
+        -0.35,
+        -0.4
+      ],
+      "disableShowmances": false,
+      "attractedTo": [
+        "Female"
+      ]
+    },
+    {
+      "file": "Sana Futaba.png",
+      "name": [
+        "Sana",
+        "",
+        "Futaba"
+      ],
+      "gender": "Female",
+      "age": 14,
+      "hometown": "Kamihama City",
+      "occupation": "Middle School Student",
+      "quote": "Even if nobody notices I'm here, I still want to protect everyone.",
+      "personality": "Avoidant",
+      "archetype": "Wallflower",
+      "stats": {
+        "physical": 7,
+        "mental": 5,
+        "stamina": 8,
+        "charisma": 2,
+        "temper": 2,
+        "luck": 6
+      },
+      "traits": [
+        0.75,
+        0.95,
+        0.85,
+        0.7,
+        0.35,
+        -0.95,
+        0.4,
+        -0.75
+      ],
+      "disableShowmances": false,
+      "attractedTo": [
+        "Female"
+      ]
+    },
+    {
+      "file": "Tsuruno Yui.png",
+      "name": [
+        "Tsuruno",
+        "",
+        "Yui"
+      ],
+      "gender": "Female",
+      "age": 17,
+      "hometown": "Kamihama City",
+      "occupation": "Banbanzai Waitress",
+      "quote": "I'm going to become the mightiest houseguest in Big Brother history!",
+      "personality": "Energetic",
+      "archetype": "Firecracker",
+      "stats": {
+        "physical": 7,
+        "mental": 4,
+        "stamina": 6,
+        "charisma": 7,
+        "temper": 4,
+        "luck": 2
+      },
+      "traits": [
+        0.9,
+        0.85,
+        0.75,
+        0.8,
+        0.15,
+        0.55,
+        0.7,
+        0.85
+      ],
+      "disableShowmances": false,
+      "attractedTo": [
+        "Female"
+      ]
+    },
+    {
+      "file": "Felicia",
+      "name": [
+        "Felicia",
+        "",
+        "Mitsuki"
+      ],
+      "gender": "Female",
+      "age": 13,
+      "hometown": "Kamihama City",
+      "occupation": "Freelance Mercenary",
+      "quote": "I'm gonna smash every comp in my way!",
+      "personality": "Impulsive",
+      "archetype": "Chaos Agent",
+      "stats": {
+        "physical": 8,
+        "mental": 2,
+        "stamina": 6,
+        "charisma": 4,
+        "temper": 8,
+        "luck": 2
+      },
+      "traits": [
+        0.35,
+        0.7,
+        0.85,
+        0.15,
+        -0.8,
+        0.45,
+        0.25,
+        0.9
       ],
       "disableShowmances": false,
       "attractedTo": [
