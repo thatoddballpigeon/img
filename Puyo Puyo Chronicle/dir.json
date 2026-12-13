@@ -34,7 +34,6 @@
         "",
         ""
       ],
-      "alias": "",
       "gender": "Female",
       "age": 16,
       "hometown": "Puyo World",
@@ -70,7 +69,6 @@
         "",
         ""
       ],
-      "alias": "",
       "gender": "Female",
       "age": 13,
       "hometown": "Primp Town",
@@ -105,7 +103,6 @@
         "",
         "Nadja"
       ],
-      "alias": "",
       "gender": "Female",
       "age": 16,
       "hometown": "Primp Town",
@@ -742,7 +739,6 @@
         "",
         ""
       ],
-      "alias": "Risukuma",
       "gender": "Male",
       "age": 15,
       "hometown": "Suzuran",
@@ -782,7 +778,6 @@
         "",
         ""
       ],
-      "alias": "Rulue",
       "gender": "Female",
       "age": 18,
       "hometown": "Rulue's Mansion",
@@ -858,7 +853,6 @@
         "",
         "Wegey"
       ],
-      "alias": "Schezo",
       "gender": "Male",
       "age": 150,
       "hometown": "Dark Forest",
@@ -932,7 +926,6 @@
         "",
         ""
       ],
-      "alias": "Sig",
       "gender": "Male",
       "age": 13,
       "hometown": "Primp Town",
@@ -1043,7 +1036,6 @@
         "",
         ""
       ],
-      "alias": "Ghost Twins",
       "gender": "Non-binary",
       "age": 12,
       "hometown": "Haunted Mansion",
