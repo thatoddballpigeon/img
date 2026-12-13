@@ -24,26 +24,47 @@
         "luck": 3
       },
       "traits": [0.65, 0.3, -0.6, 0.5, 0.9, 0.15, -0.45, -0.5],
-      "intruder": {
-        "isIntruder": false,
-        "introWeek": 2
-      },
       "disableShowmances": false,
       "attractedTo": ["Male", "Female", "Non-Binary"],
-      "secretTwin": {
-        "isTwin": false,
-        "isPrimaryTwin": false,
-        "twinPartner": null,
-        "twinEntryEpisode": 5,
-        "twinEntryCancelled": false,
-        "twinEntryWeek": 5
+    },
+    {
+      "file": "Ally.png",
+      "name": [
+        "Ally",
+        "",
+        ""
+      ],
+      "alias": "",
+      "gender": "Female",
+      "age": 16,
+      "hometown": "Puyo World",
+      "occupation": "Adventurer",
+      "quote": "Love is the greatest magic of all!",
+      "attractedTo": [
+        "Male",
+        "Female",
+        "Non-Binary"
+      ],
+      "personality": "Optimistic",
+      "archetype": "Romantic",
+      "stats": {
+        "physical": 6,
+        "mental": 4,
+        "stamina": 7,
+        "charisma": 7,
+        "temper": 3,
+        "luck": 3
       },
-      "popularity": {
-        "fame": null,
-        "popularity": 50,
-        "startPopularity": null,
-        "_popTouched": false
-      }
-    }
+      "traits": [
+        0.95,
+        0.9,
+        0.95,
+        0.85,
+        -0.35,
+        -0.7,
+        0.9,
+        0.8
+      ]
+    },
   ]
 }
