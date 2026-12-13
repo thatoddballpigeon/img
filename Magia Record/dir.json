@@ -72,7 +72,12 @@
       "disableShowmances": false,
       "attractedTo": [
         "Female"
-      ]
+      ],
+      "popularity": {
+        "fame": null,
+        "popularity": 75,
+        "_popTouched": true
+      }
     },
     {
       "file": "Sana Futaba.png",
@@ -179,6 +184,543 @@
         0.45,
         0.25,
         0.9
+      ],
+      "disableShowmances": false,
+      "attractedTo": [
+        "Female"
+      ]
+    },
+    {
+      "file": "Rena Minami.png",
+      "name": [
+        "Rena",
+        "",
+        "Minami"
+      ],
+      "gender": "Female",
+      "age": 15,
+      "hometown": "Kamihama City",
+      "occupation": "High School Student",
+      "quote": "I'm not crying because I care about you people or anything!",
+      "personality": "Emotional",
+      "archetype": "Drama Queen",
+      "stats": {
+        "physical": 5,
+        "mental": 5,
+        "stamina": 4,
+        "charisma": 4,
+        "temper": 8,
+        "luck": 4
+      },
+      "traits": [
+        0.3,
+        0.75,
+        -0.35,
+        0.25,
+        -0.85,
+        -0.4,
+        0.35,
+        0.95
+      ],
+      "disableShowmances": false,
+      "attractedTo": [
+        "Female"
+      ]
+    },
+    {
+      "file": "Momoko Togame.png",
+      "name": [
+        "Momoko",
+        "",
+        "Togame"
+      ],
+      "alias": "",
+      "gender": "Female",
+      "age": 16,
+      "hometown": "Kamihama City",
+      "occupation": "High School Student",
+      "quote": "Leave it to big sis—I've got everyone's backs in this house!",
+      "personality": "Outgoing",
+      "archetype": "Hot Mess",
+      "stats": {
+        "physical": 7,
+        "mental": 4,
+        "stamina": 6,
+        "charisma": 7,
+        "temper": 5,
+        "luck": 1
+      },
+      "traits": [
+        0.8600000000000001,
+        1,
+        0.8400000000000001,
+        0.72,
+        0,
+        -0.6,
+        0.6599999999999999,
+        0.3799999999999999
+      ],
+      "disableShowmances": false,
+      "attractedTo": [
+        "Male",
+        "Female",
+        "Non-binary"
+      ]
+    },
+    {
+      "file": "Kaede Akino.png",
+      "name": [
+        "Kaede",
+        "",
+        "Akino"
+      ],
+      "gender": "Female",
+      "age": 14,
+      "hometown": "Kamihama City",
+      "occupation": "Middle School Student",
+      "quote": "I might get scared easily, but I'll still do my best for everyone!",
+      "personality": "Cooperative",
+      "archetype": "Sweetheart",
+      "stats": {
+        "physical": 4,
+        "mental": 5,
+        "stamina": 5,
+        "charisma": 7,
+        "temper": 3,
+        "luck": 6
+      },
+      "traits": [
+        0.9,
+        0.9,
+        0.85,
+        0.95,
+        0.2,
+        -0.85,
+        0.8,
+        -0.35
+      ],
+      "disableShowmances": false,
+      "attractedTo": [
+        "Female"
+      ]
+    },
+    {
+      "file": "Mitama Yakumo.png",
+      "name": [
+        "Mitama",
+        "",
+        "Yakumo"
+      ],
+      "gender": "Female",
+      "age": 17,
+      "hometown": "Kamihama City",
+      "occupation": "Coordinator / High School Student",
+      "quote": "I'm completely neutral—now tell me all your secrets while I adjust your Soul Gem.",
+      "personality": "Mysterious",
+      "archetype": "Free Agent",
+      "stats": {
+        "physical": 2,
+        "mental": 7,
+        "stamina": 4,
+        "charisma": 8,
+        "temper": 3,
+        "luck": 6
+      },
+      "traits": [
+        0.65,
+        -0.25,
+        -0.2,
+        0.55,
+        0.75,
+        0.15,
+        -0.45,
+        0.35
+      ],
+      "disableShowmances": false,
+      "attractedTo": [
+        "Female"
+      ]
+    },
+    {
+      "file": "Touka Satomi.png",
+      "name": [
+        "Touka",
+        "",
+        "Satomi"
+      ],
+      "gender": "Female",
+      "age": 11,
+      "hometown": "Kamihama City",
+      "occupation": "Elementary School Student / Magius Founder",
+      "quote": "Statistically speaking, all of you are just pawns in my winning equation!",
+      "personality": "Ambitious",
+      "archetype": "Logician",
+      "stats": {
+        "physical": 3,
+        "mental": 10,
+        "stamina": 7,
+        "charisma": 4,
+        "temper": 2,
+        "luck": 4
+      },
+      "traits": [
+        -0.6,
+        0.8,
+        -0.4,
+        0.10000000000000009,
+        0.3999999999999999,
+        0.8999999999999999,
+        0.19999999999999996,
+        -0.7
+      ],
+      "disableShowmances": true,
+      "popularity": {
+        "fame": null,
+        "popularity": 65,
+        "_popTouched": true
+      }
+    },
+    {
+      "file": "Nemu Hiiragi.png",
+      "name": [
+        "Nemu",
+        "",
+        "Hiiragi"
+      ],
+      "gender": "Female",
+      "age": 11,
+      "hometown": "Kamihama City",
+      "occupation": "Elementary School Student / Author",
+      "quote": "Every houseguest is just a character in the story I've already written.",
+      "personality": "Strategic",
+      "archetype": "Schemer",
+      "stats": {
+        "physical": 1,
+        "mental": 9,
+        "stamina": 2,
+        "charisma": 7,
+        "temper": 3,
+        "luck": 8
+      },
+      "traits": [
+        -0.15,
+        0.45,
+        -0.55,
+        0.35,
+        0.7,
+        0.4,
+        -0.65,
+        -0.25
+      ],
+      "disableShowmances": true
+    },
+    {
+      "file": "Ui Tamaki.png",
+      "name": [
+        "Ui",
+        "",
+        "Tamaki"
+      ],
+      "gender": "Female",
+      "age": 11,
+      "hometown": "Takarazaki City",
+      "occupation": "Elementary School Student",
+      "quote": "Everyone in this house deserves to be saved—I won't give up on anyone!",
+      "personality": "Innocent",
+      "archetype": "Sweetheart",
+      "stats": {
+        "physical": 2,
+        "mental": 6,
+        "stamina": 3,
+        "charisma": 9,
+        "temper": 2,
+        "luck": 8
+      },
+      "traits": [
+        0.95,
+        0.95,
+        0.9,
+        0.9,
+        0.55,
+        -0.9,
+        0.85,
+        -0.25
+      ],
+      "disableShowmances": true
+    },
+    {
+      "file": "Alina Gray.png",
+      "name": [
+        "Alina",
+        "",
+        "Gray"
+      ],
+      "alias": "",
+      "gender": "Female",
+      "age": 16,
+      "hometown": "Kamihama City",
+      "occupation": "High School Student / Avant-Garde Artist",
+      "quote": "Evicting you people isn't strategy—it's performance art!",
+      "personality": "Cynical",
+      "archetype": "Snob",
+      "stats": {
+        "physical": 3,
+        "mental": 7,
+        "stamina": 7,
+        "charisma": 6,
+        "temper": 2,
+        "luck": 5
+      },
+      "traits": [
+        -0.88,
+        -0.4,
+        1,
+        -0.6799999999999999,
+        -0.30000000000000004,
+        0.76,
+        0.56,
+        1
+      ],
+      "disableShowmances": false,
+      "attractedTo": [
+        "Female"
+      ],
+      "popularity": {
+        "fame": null,
+        "popularity": 72,
+        "_popTouched": true
+      }
+    },
+    {
+      "imageURL": "Mifuyu Azusa.png",
+      "name": [
+        "Mifuyu",
+        "",
+        "Azusa"
+      ],
+      "alias": "",
+      "gender": "Female",
+      "age": 19,
+      "hometown": "Kamihama City",
+      "occupation": "College Student / Magius White Feather",
+      "quote": "Sometimes you have to make painful compromises in this house to protect the people you love.",
+      "personality": "Respectful",
+      "archetype": "Crybaby",
+      "stats": {
+        "physical": 3,
+        "mental": 7,
+        "stamina": 5,
+        "charisma": 6,
+        "temper": 7,
+        "luck": 2
+      },
+      "traits": [
+        0.6000000000000001,
+        -0.09999999999999998,
+        0.3999999999999999,
+        0.19999999999999996,
+        -0.5,
+        -0.8,
+        0.19999999999999996,
+        0.30000000000000004
+      ],
+      "disableShowmances": false,
+      "attractedTo": [
+        "Female",
+        "Non-binary"
+      ]
+    },
+    {
+      "file": "Tsukuyo Amane.png",
+      "name": [
+        "Tsukuyo",
+        "",
+        "Amane"
+      ],
+      "gender": "Female",
+      "age": 16,
+      "hometown": "Kamihama City",
+      "occupation": "High School Student / Traditional Flute Player",
+      "quote": "Please excuse my manners—even in this house, grace and loyalty come first.",
+      "personality": "Respectful",
+      "archetype": "Loyal Ally",
+      "stats": {
+        "physical": 6,
+        "mental": 5,
+        "stamina": 6,
+        "charisma": 7,
+        "temper": 3,
+        "luck": 3
+      },
+      "traits": [
+        0.7,
+        0.9,
+        0.45,
+        0.85,
+        0.75,
+        -0.3,
+        0.4,
+        -0.45
+      ],
+      "disableShowmances": false,
+      "attractedTo": [
+        "Female"
+      ],
+      "secretTwin": {
+        "isTwin": false,
+        "isPrimaryTwin": true,
+        "twinPartner": 15,
+        "twinEntryEpisode": 5
+      }
+    },
+    {
+      "file": "Tsukasa Amane.png",
+      "name": [
+        "Tsukasa",
+        "",
+        "Amane"
+      ],
+      "gender": "Female",
+      "age": 16,
+      "hometown": "Kamihama City",
+      "occupation": "High School Student / Bamboo Craftsman",
+      "quote": "Don't underestimate me just because I don't put on airs—I've got my twin's back!",
+      "personality": "Casual",
+      "archetype": "Sidekick",
+      "stats": {
+        "physical": 7,
+        "mental": 4,
+        "stamina": 6,
+        "charisma": 6,
+        "temper": 4,
+        "luck": 3
+      },
+      "traits": [
+        0.75,
+        0.9,
+        0.75,
+        0.85,
+        0.45,
+        -0.45,
+        0.5,
+        0.15
+      ],
+      "disableShowmances": false,
+      "attractedTo": [
+        "Female"
+      ],
+      "secretTwin": {
+        "isTwin": true,
+        "isPrimaryTwin": false,
+        "twinPartner": 14,
+        "twinEntryEpisode": 5
+      }
+    },
+    {
+      "file": "Uwasa of the Eternal Sakura.png",
+      "name": [
+        "Sakurako",
+        "",
+        "Hiiragi"
+      ],
+      "gender": "Female",
+      "age": 15,
+      "hometown": "Kamihama City",
+      "occupation": "Rumor / High School Student",
+      "quote": "A Rumor only exists if people believe in it—so let's make an alliance that lasts forever!",
+      "personality": "Innocent",
+      "archetype": "Mystic",
+      "stats": {
+        "physical": 6,
+        "mental": 5,
+        "stamina": 7,
+        "charisma": 6,
+        "temper": 2,
+        "luck": 4
+      },
+      "traits": [
+        0.8,
+        0.95,
+        0.9,
+        0.85,
+        0.6,
+        -0.55,
+        0.85,
+        -0.2
+      ],
+      "disableShowmances": false,
+      "attractedTo": [
+        "Female"
+      ]
+    },
+    {
+      "file": "Kanae Yukino.png",
+      "name": [
+        "Kanae",
+        "",
+        "Yukino"
+      ],
+      "gender": "Female",
+      "age": 16,
+      "hometown": "Kamihama City",
+      "occupation": "High School Student / Guitarist",
+      "quote": "I'm not gonna talk big—I'll just put everything on the line to protect my crew.",
+      "personality": "Stoic",
+      "archetype": "Lone Wolf",
+      "stats": {
+        "physical": 7,
+        "mental": 5,
+        "stamina": 7,
+        "charisma": 5,
+        "temper": 4,
+        "luck": 2
+      },
+      "traits": [
+        0.25,
+        0.95,
+        0.85,
+        0.45,
+        0.7,
+        -0.55,
+        -0.25,
+        -0.35
+      ],
+      "disableShowmances": false,
+      "attractedTo": [
+        "Female"
+      ]
+    },
+    {
+      "file": "Mel Anna.png",
+      "name": [
+        "Mel",
+        "",
+        "Anna"
+      ],
+      "gender": "Female",
+      "age": 15,
+      "hometown": "Kamihama City",
+      "occupation": "High School Student / Fortune Teller",
+      "quote": "The cards already told me who's going on the block this week!",
+      "personality": "Optimistic",
+      "archetype": "Mystic",
+      "stats": {
+        "physical": 4,
+        "mental": 6,
+        "stamina": 5,
+        "charisma": 8,
+        "temper": 2,
+        "luck": 5
+      },
+      "traits": [
+        0.9,
+        0.9,
+        0.85,
+        0.85,
+        0.55,
+        -0.65,
+        0.8,
+        0.35
       ],
       "disableShowmances": false,
       "attractedTo": [
