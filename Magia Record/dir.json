@@ -1,1 +1,41 @@
-
+{
+  "files": [
+    {
+      "file": "Iroha Tamaki.png",
+      "name": [
+        "Iroha",
+        "",
+        "Tamaki"
+      ],
+      "gender": "Female",
+      "age": 15,
+      "hometown": "Takarazaki City",
+      "occupation": "Middle School Student",
+      "quote": "I can't just leave someone in trouble alone.",
+      "personality": "Courageous",
+      "archetype": "Healer",
+      "stats": {
+        "physical": 5,
+        "mental": 6,
+        "stamina": 7,
+        "charisma": 7,
+        "temper": 3,
+        "luck": 4
+      },
+      "traits": [
+        0.85,
+        0.9,
+        0.8,
+        0.85,
+        0.65,
+        -0.8,
+        0.75,
+        -0.35
+      ],
+      "disableShowmances": false,
+      "attractedTo": [
+        "Female"
+      ]
+    }
+  ]
+}
