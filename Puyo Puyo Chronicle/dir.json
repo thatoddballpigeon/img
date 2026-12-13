@@ -96,8 +96,260 @@
         0.85,
         0.7
       ],
-      "disableShowmances": true,
-      "attractedTo": []
+      "disableShowmances": true
+    },
+    {
+      "file": "Arle.png",
+      "name": [
+        "Arle",
+        "",
+        "Nadja"
+      ],
+      "alias": "",
+      "gender": "Female",
+      "age": 16,
+      "hometown": "Primp Town",
+      "occupation": "Magician",
+      "quote": "Bayoen!",
+      "personality": "Adventurous",
+      "archetype": "Hero",
+      "stats": {
+        "physical": 6,
+        "mental": 5,
+        "stamina": 6,
+        "charisma": 6,
+        "temper": 4,
+        "luck": 3
+      },
+      "traits": [
+        0.7,
+        0.85,
+        0.85,
+        0.75,
+        0.15,
+        0.1,
+        0.4,
+        0.45
+      ],
+      "disableShowmances": true
+    },
+    {
+      "file": "Carbuncle.png",
+      "name": [
+        "Carbuncle",
+        "",
+        ""
+      ],
+      "alias": "Carby",
+      "gender": "Other",
+      "age": 18,
+      "hometown": "Primp Town",
+      "occupation": "Mascot",
+      "quote": "Gu-gu-gu!",
+      "personality": "Playful",
+      "archetype": "Sidekick",
+      "stats": {
+        "physical": 5,
+        "mental": 3,
+        "stamina": 7,
+        "charisma": 7,
+        "temper": 3,
+        "luck": 5
+      },
+      "traits": [
+        0.8,
+        0.9,
+        0.95,
+        0.65,
+        -0.3,
+        -0.25,
+        0.75,
+        0.65
+      ],
+      "disableShowmances": true
+    },
+    {
+      "file": "Donguri Gaeru.png",
+      "name": [
+        "Donguri Gaeru",
+        "",
+        ""
+      ],
+      "gender": "Male",
+      "age": 18,
+      "hometown": "Primp Forest",
+      "occupation": "Forest Dweller",
+      "quote": "Kero!",
+      "personality": "Playful",
+      "archetype": "Free Spirit",
+      "stats": {
+        "physical": 5,
+        "mental": 3,
+        "stamina": 7,
+        "charisma": 6,
+        "temper": 5,
+        "luck": 4
+      },
+      "traits": [
+        0.75,
+        0.65,
+        0.9,
+        0.7,
+        0.15,
+        -0.45,
+        0.7,
+        0.45
+      ],
+      "disableShowmances": true
+    },
+    {
+      "file": "Draco.png",
+      "name": [
+        "Draco",
+        "",
+        "Centauros"
+      ],
+      "gender": "Female",
+      "age": 16,
+      "hometown": "Dragon Village",
+      "occupation": "Beauty Pageant Contestant",
+      "quote": "Gao! I'm the cutest of them all!",
+      "personality": "Competitive",
+      "archetype": "Beauty Queen",
+      "stats": {
+        "physical": 7,
+        "mental": 3,
+        "stamina": 7,
+        "charisma": 7,
+        "temper": 2,
+        "luck": 4
+      },
+      "traits": [
+        0.55,
+        0.7,
+        0.9,
+        0.45,
+        -0.65,
+        0.75,
+        0.6,
+        0.85
+      ],
+      "disableShowmances": false,
+      "attractedTo": [
+        "Male",
+        "Female",
+        "Non-binary"
+      ]
+    },
+    {
+      "file": "Ecolo.png",
+      "name": [
+        "Ecolo",
+        "",
+        ""
+      ],
+      "gender": "Non-binary",
+      "age": 99,
+      "hometown": "Spacetime",
+      "occupation": "Dimensional Traveler",
+      "quote": "Ooh, looks like fun!",
+      "personality": "Mischievous",
+      "archetype": "Chaos Agent",
+      "stats": {
+        "physical": 4,
+        "mental": 7,
+        "stamina": 6,
+        "charisma": 4,
+        "temper": 3,
+        "luck": 6
+      },
+      "traits": [
+        -0.2,
+        -0.5,
+        -0.4,
+        -0.6,
+        -0.55,
+        0.5,
+        -0.35,
+        0.85
+      ],
+      "disableShowmances": true
+    },
+    {
+      "file": "Feli.png",
+      "name": [
+        "Feli",
+        "",
+        ""
+      ],
+      "gender": "Female",
+      "age": 14,
+      "hometown": "Primp Town",
+      "occupation": "Fortune Teller",
+      "quote": "The stars foretell your defeat...",
+      "personality": "Gloomy",
+      "archetype": "Goth",
+      "stats": {
+        "physical": 3,
+        "mental": 7,
+        "stamina": 4,
+        "charisma": 4,
+        "temper": 3,
+        "luck": 9
+      },
+      "traits": [
+        -0.35,
+        0.85,
+        0.45,
+        -0.4,
+        -0.45,
+        0.25,
+        -0.5,
+        0.8
+      ],
+      "disableShowmances": false,
+      "attractedTo": [
+        "Male"
+      ]
+    },
+    {
+      "file": "Harpy.png",
+      "name": [
+        "Harpy",
+        "",
+        ""
+      ],
+      "gender": "Female",
+      "age": 14,
+      "hometown": "Sky Valley",
+      "occupation": "Tone-Deaf Singer",
+      "quote": "La-la-laaa~!",
+      "personality": "Optimistic",
+      "archetype": "Free Spirit",
+      "stats": {
+        "physical": 5,
+        "mental": 3,
+        "stamina": 7,
+        "charisma": 5,
+        "temper": 6,
+        "luck": 4
+      },
+      "traits": [
+        0.85,
+        0.7,
+        0.9,
+        0.75,
+        0.35,
+        0.25,
+        0.85,
+        0.65
+      ],
+      "disableShowmances": false,
+      "attractedTo": [
+        "Male",
+        "Female",
+        "Non-binary"
+      ]
     }
   ]
 }
