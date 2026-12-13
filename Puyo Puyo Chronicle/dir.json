@@ -350,6 +350,726 @@
         "Female",
         "Non-binary"
       ]
+    },
+    {
+      "file": "Klug.png",
+      "name": [
+        "Klug",
+        "",
+        ""
+      ],
+      "gender": "Male",
+      "age": 18,
+      "hometown": "Primp Town",
+      "occupation": "Honor Student",
+      "quote": "Behold the power of my intellect!",
+      "personality": "Arrogant",
+      "archetype": "Nerd",
+      "stats": {
+        "physical": 2,
+        "mental": 9,
+        "stamina": 4,
+        "charisma": 4,
+        "temper": 4,
+        "luck": 7
+      },
+      "traits": [
+        -0.3,
+        0.35,
+        -0.2,
+        -0.25,
+        -0.35,
+        0.85,
+        -0.2,
+        0.75
+      ],
+      "disableShowmances": false,
+      "attractedTo": [
+        "Female"
+      ]
+    },
+    {
+      "file": "Lemres.png",
+      "name": [
+        "Lemres",
+        "",
+        ""
+      ],
+      "gender": "Male",
+      "age": 21,
+      "hometown": "Primp Town",
+      "occupation": "Comet Warlock",
+      "quote": "Would you like some candy?",
+      "personality": "Calm",
+      "archetype": "Charmer",
+      "stats": {
+        "physical": 3,
+        "mental": 8,
+        "stamina": 4,
+        "charisma": 7,
+        "temper": 6,
+        "luck": 2
+      },
+      "traits": [
+        0.85,
+        0.75,
+        0.3,
+        0.75,
+        0.7,
+        -0.35,
+        0.45,
+        -0.45
+      ],
+      "disableShowmances": false,
+      "attractedTo": [
+        "Male",
+        "Female",
+        "Non-binary"
+      ]
+    },
+    {
+      "file": "Lidelle.png",
+      "name": [
+        "Lidelle",
+        "",
+        ""
+      ],
+      "gender": "Female",
+      "age": 18,
+      "hometown": "Primp Town",
+      "occupation": "Magic Student",
+      "quote": "U-um, please don't stare at my horns...",
+      "personality": "Reserved",
+      "archetype": "Wallflower",
+      "stats": {
+        "physical": 5,
+        "mental": 5,
+        "stamina": 5,
+        "charisma": 4,
+        "temper": 7,
+        "luck": 4
+      },
+      "traits": [
+        0.85,
+        0.8,
+        0.9,
+        0.85,
+        0.25,
+        -0.8,
+        0.75,
+        -0.7
+      ],
+      "disableShowmances": false,
+      "attractedTo": [
+        "Male",
+        "Female",
+        "Non-binary"
+      ]
+    },
+    {
+      "file": "Maguro.png",
+      "name": [
+        "Maguro",
+        "",
+        "Sasaki"
+      ],
+      "gender": "Male",
+      "age": 18,
+      "hometown": "Suzuran",
+      "occupation": "Fishmonger's Son",
+      "quote": "Stay stylish, everyone!",
+      "personality": "Charismatic",
+      "archetype": "Social Butterfly",
+      "stats": {
+        "physical": 5,
+        "mental": 5,
+        "stamina": 5,
+        "charisma": 8,
+        "temper": 4,
+        "luck": 3
+      },
+      "traits": [
+        0.8,
+        0.85,
+        0.75,
+        0.8,
+        0.65,
+        0.35,
+        0.7,
+        0.35
+      ],
+      "disableShowmances": false,
+      "attractedTo": [
+        "Male",
+        "Female",
+        "Non-binary"
+      ]
+    },
+    {
+      "file": "Ocean Prince.png",
+      "name": [
+        "Ocean Prince",
+        "",
+        ""
+      ],
+      "alias": "Prince Salde",
+      "gender": "Male",
+      "age": 18,
+      "hometown": "Ocean Kingdom",
+      "occupation": "Royalty",
+      "quote": "Bow before your future king!",
+      "personality": "Arrogant",
+      "archetype": "Heir",
+      "stats": {
+        "physical": 3,
+        "mental": 5,
+        "stamina": 4,
+        "charisma": 7,
+        "temper": 3,
+        "luck": 8
+      },
+      "traits": [
+        -0.25,
+        0.55,
+        0.65,
+        -0.45,
+        -0.5,
+        0.9,
+        -0.2,
+        0.8
+      ],
+      "disableShowmances": false,
+      "attractedTo": [
+        "Female"
+      ]
+    },
+    {
+      "file": "Onion Pixy.png",
+      "name": [
+        "Onion Pixy",
+        "",
+        ""
+      ],
+      "alias": "Oni",
+      "gender": "Male",
+      "age": 18,
+      "hometown": "Primp Forest",
+      "occupation": "Forest Pixie",
+      "quote": "Oni-on!",
+      "personality": "Dramatic",
+      "archetype": "Crybaby",
+      "stats": {
+        "physical": 4,
+        "mental": 4,
+        "stamina": 6,
+        "charisma": 6,
+        "temper": 3,
+        "luck": 7
+      },
+      "traits": [
+        0.75,
+        0.85,
+        0.9,
+        0.7,
+        -0.45,
+        -0.35,
+        0.65,
+        0.75
+      ],
+      "disableShowmances": false,
+      "attractedTo": [
+        "Female"
+      ]
+    },
+    {
+      "file": "Raffina.png",
+      "name": [
+        "Raffina",
+        "",
+        ""
+      ],
+      "gender": "Female",
+      "age": 18,
+      "hometown": "Primp Town",
+      "occupation": "Martial Artist",
+      "quote": "Ohoho! Know your place!",
+      "personality": "Arrogant",
+      "archetype": "Primadonna",
+      "stats": {
+        "physical": 8,
+        "mental": 3,
+        "stamina": 7,
+        "charisma": 6,
+        "temper": 3,
+        "luck": 3
+      },
+      "traits": [
+        -0.15,
+        0.55,
+        0.75,
+        -0.35,
+        -0.45,
+        0.9,
+        -0.2,
+        0.85
+      ],
+      "disableShowmances": false,
+      "attractedTo": [
+        "Male",
+        "Female",
+        "Non-binary"
+      ]
+    },
+    {
+      "file": "Rafisol.png",
+      "name": [
+        "Rafisol",
+        "",
+        ""
+      ],
+      "gender": "Female",
+      "age": 18,
+      "hometown": "Puyo World",
+      "occupation": "Entity of Darkness",
+      "quote": "What is this feeling...?",
+      "personality": "Mysterious",
+      "archetype": "Enigma",
+      "stats": {
+        "physical": 6,
+        "mental": 7,
+        "stamina": 6,
+        "charisma": 4,
+        "temper": 4,
+        "luck": 3
+      },
+      "traits": [
+        -0.15,
+        0.75,
+        0.55,
+        -0.25,
+        -0.1,
+        -0.2,
+        -0.45,
+        0.65
+      ],
+      "disableShowmances": false,
+      "attractedTo": [
+        "Male",
+        "Female",
+        "Non-binary"
+      ]
+    },
+    {
+      "file": "Ragnus.png",
+      "name": [
+        "Ragnus",
+        "",
+        "Bisashi"
+      ],
+      "gender": "Male",
+      "age": 22,
+      "hometown": "Hero's Kingdom",
+      "occupation": "Hero",
+      "quote": "Evil shall never prevail!",
+      "personality": "Courageous",
+      "archetype": "Hero",
+      "stats": {
+        "physical": 7,
+        "mental": 4,
+        "stamina": 7,
+        "charisma": 7,
+        "temper": 3,
+        "luck": 2
+      },
+      "traits": [
+        0.75,
+        0.9,
+        0.95,
+        0.8,
+        -0.35,
+        0.35,
+        0.7,
+        0.85
+      ],
+      "disableShowmances": false,
+      "attractedTo": [
+        "Female"
+      ]
+    },
+    {
+      "file": "Ringo.png",
+      "name": [
+        "Ringo",
+        "",
+        "Andou"
+      ],
+      "gender": "Female",
+      "age": 14,
+      "hometown": "Suzuran",
+      "occupation": "Physics Club Member",
+      "quote": "Sine, cosine, tangent!",
+      "personality": "Logical",
+      "archetype": "Analyst",
+      "stats": {
+        "physical": 4,
+        "mental": 8,
+        "stamina": 5,
+        "charisma": 6,
+        "temper": 4,
+        "luck": 3
+      },
+      "traits": [
+        0.65,
+        0.85,
+        0.8,
+        0.75,
+        0.15,
+        0.1,
+        0.45,
+        0.55
+      ],
+      "disableShowmances": false,
+      "attractedTo": [
+        "Male",
+        "Female",
+        "Non-binary"
+      ]
+    },
+    {
+      "file": "Risukuma",
+      "name": [
+        "Risukuma",
+        "",
+        ""
+      ],
+      "alias": "Risukuma",
+      "gender": "Male",
+      "age": 15,
+      "hometown": "Suzuran",
+      "occupation": "Chemistry Club President",
+      "quote": "Love is a chemical reaction!",
+      "personality": "Eccentric",
+      "archetype": "Scientist",
+      "stats": {
+        "physical": 4,
+        "mental": 8,
+        "stamina": 4,
+        "charisma": 6,
+        "temper": 5,
+        "luck": 3
+      },
+      "traits": [
+        0.7,
+        0.8,
+        0.35,
+        0.75,
+        0.25,
+        0.2,
+        0.65,
+        0.8
+      ],
+      "disableShowmances": false,
+      "attractedTo": [
+        "Male",
+        "Female",
+        "Non-binary"
+      ]
+    },
+    {
+      "file": "Rulue.png",
+      "name": [
+        "Rulue",
+        "",
+        ""
+      ],
+      "alias": "Rulue",
+      "gender": "Female",
+      "age": 18,
+      "hometown": "Rulue's Mansion",
+      "occupation": "Fighting Queen",
+      "quote": "I am the future Queen of Darkness!",
+      "personality": "Aggressive",
+      "archetype": "Physical Threat",
+      "stats": {
+        "physical": 9,
+        "mental": 3,
+        "stamina": 7,
+        "charisma": 6,
+        "temper": 2,
+        "luck": 3
+      },
+      "traits": [
+        -0.25,
+        0.9,
+        0.85,
+        -0.35,
+        -0.7,
+        0.85,
+        -0.3,
+        0.9
+      ],
+      "disableShowmances": false,
+      "attractedTo": [
+        "Male"
+      ]
+    },
+    {
+      "file": "Satan.png",
+      "name": [
+        "Satan",
+        "",
+        ""
+      ],
+      "alias": "Dark Prince",
+      "gender": "Male",
+      "age": 9999,
+      "hometown": "Dark Castle",
+      "occupation": "Dark Prince",
+      "quote": "Arle, my beloved!",
+      "personality": "Dramatic",
+      "archetype": "Wannabe Villain",
+      "stats": {
+        "physical": 6,
+        "mental": 7,
+        "stamina": 6,
+        "charisma": 6,
+        "temper": 3,
+        "luck": 2
+      },
+      "traits": [
+        0.15,
+        0.75,
+        0.65,
+        -0.3,
+        -0.45,
+        0.9,
+        -0.15,
+        0.9
+      ],
+      "disableShowmances": false,
+      "attractedTo": [
+        "Female"
+      ]
+    },
+    {
+      "file": "Schezo.png",
+      "name": [
+        "Schezo",
+        "",
+        "Wegey"
+      ],
+      "alias": "Schezo",
+      "gender": "Male",
+      "age": 150,
+      "hometown": "Dark Forest",
+      "occupation": "Dark Wizard",
+      "quote": "I want you!",
+      "personality": "Stoic",
+      "archetype": "Lone Wolf",
+      "stats": {
+        "physical": 7,
+        "mental": 7,
+        "stamina": 6,
+        "charisma": 3,
+        "temper": 5,
+        "luck": 2
+      },
+      "traits": [
+        -0.15,
+        0.55,
+        0.85,
+        -0.35,
+        0.25,
+        0.45,
+        -0.25,
+        0.55
+      ],
+      "disableShowmances": false,
+      "attractedTo": [
+        "Male",
+        "Female",
+        "Non-binary"
+      ]
+    },
+    {
+      "file": "Serilly.png",
+      "name": [
+        "Serilly",
+        "",
+        ""
+      ],
+      "gender": "Female",
+      "age": 15,
+      "hometown": "Deep Sea",
+      "occupation": "Mermaid",
+      "quote": "P-please don't eat me!",
+      "personality": "Neurotic",
+      "archetype": "Paranoid",
+      "stats": {
+        "physical": 4,
+        "mental": 4,
+        "stamina": 6,
+        "charisma": 6,
+        "temper": 3,
+        "luck": 7
+      },
+      "traits": [
+        0.7,
+        0.75,
+        0.9,
+        0.65,
+        -0.75,
+        -0.75,
+        -0.85,
+        0.75
+      ],
+      "disableShowmances": true
+    },
+    {
+      "file": "Sig.png",
+      "name": [
+        "Sig",
+        "",
+        ""
+      ],
+      "alias": "Sig",
+      "gender": "Male",
+      "age": 13,
+      "hometown": "Primp Town",
+      "occupation": "Bug Catcher",
+      "quote": "Huh? Oh... okay.",
+      "personality": "Absentminded",
+      "archetype": "Blank Slate",
+      "stats": {
+        "physical": 5,
+        "mental": 4,
+        "stamina": 5,
+        "charisma": 4,
+        "temper": 8,
+        "luck": 4
+      },
+      "traits": [
+        0.35,
+        0.7,
+        0.9,
+        0.55,
+        0.85,
+        -0.65,
+        0.65,
+        -0.9
+      ],
+      "disableShowmances": true
+    },
+    {
+      "file": "Suketoudara.png",
+      "name": [
+        "Suketoudara",
+        "",
+        ""
+      ],
+      "gender": "Male",
+      "age": 25,
+      "hometown": "Ocean Depths",
+      "occupation": "Dancer",
+      "quote": "Watch my groovy moves!",
+      "personality": "Energetic",
+      "archetype": "Party Animal",
+      "stats": {
+        "physical": 7,
+        "mental": 3,
+        "stamina": 7,
+        "charisma": 7,
+        "temper": 3,
+        "luck": 3
+      },
+      "traits": [
+        0.65,
+        0.55,
+        0.85,
+        0.6,
+        -0.45,
+        0.8,
+        0.65,
+        0.9
+      ],
+      "disableShowmances": false,
+      "attractedTo": [
+        "Female"
+      ]
+    },
+    {
+      "file": "Witch.png",
+      "name": [
+        "Witch",
+        "",
+        ""
+      ],
+      "gender": "Female",
+      "age": 15,
+      "hometown": "Cherrybell",
+      "occupation": "Potion Maker",
+      "quote": "Ohohoho! Taste my latest brew!",
+      "personality": "Mischievous",
+      "archetype": "Firecracker",
+      "stats": {
+        "physical": 4,
+        "mental": 7,
+        "stamina": 5,
+        "charisma": 7,
+        "temper": 3,
+        "luck": 4
+      },
+      "traits": [
+        0.25,
+        0.55,
+        0.45,
+        -0.35,
+        -0.45,
+        0.85,
+        -0.35,
+        0.85
+      ],
+      "disableShowmances": false,
+      "attractedTo": [
+        "Male",
+        "Female",
+        "Non-binary"
+      ]
+    },
+    {
+      "file": "Yu & Rei.png",
+      "name": [
+        "Yu & Rei",
+        "",
+        ""
+      ],
+      "alias": "Ghost Twins",
+      "gender": "Non-binary",
+      "age": 12,
+      "hometown": "Haunted Mansion",
+      "occupation": "Ghostly Duo",
+      "quote": "Quiz time! Ready or not!",
+      "personality": "Playful",
+      "archetype": "Jester",
+      "stats": {
+        "physical": 3,
+        "mental": 7,
+        "stamina": 6,
+        "charisma": 6,
+        "temper": 4,
+        "luck": 4
+      },
+      "traits": [
+        0.65,
+        0.95,
+        0.75,
+        0.75,
+        -0.1,
+        -0.15,
+        0.65,
+        0.45
+      ],
+      "disableShowmances": true
     }
   ]
 }
