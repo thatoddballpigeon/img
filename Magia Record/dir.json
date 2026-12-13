@@ -74,8 +74,9 @@
         "Female"
       ],
       "popularity": {
-        "fame": null,
+        "fame": "celebrity",
         "popularity": 75,
+        "startPopularity": 75,
         "_popTouched": true
       }
     },
@@ -234,7 +235,6 @@
         "",
         "Togame"
       ],
-      "alias": "",
       "gender": "Female",
       "age": 16,
       "hometown": "Kamihama City",
@@ -375,8 +375,9 @@
       ],
       "disableShowmances": true,
       "popularity": {
-        "fame": null,
+        "fame": "celebrity",
         "popularity": 65,
+        "startPopularity": 65,
         "_popTouched": true
       }
     },
@@ -455,7 +456,6 @@
         "",
         "Gray"
       ],
-      "alias": "",
       "gender": "Female",
       "age": 16,
       "hometown": "Kamihama City",
@@ -486,8 +486,9 @@
         "Female"
       ],
       "popularity": {
-        "fame": null,
+        "fame": "celebrity",
         "popularity": 72,
+        "startPopularity": 72,
         "_popTouched": true
       }
     },
@@ -498,7 +499,6 @@
         "",
         "Azusa"
       ],
-      "alias": "",
       "gender": "Female",
       "age": 19,
       "hometown": "Kamihama City",
