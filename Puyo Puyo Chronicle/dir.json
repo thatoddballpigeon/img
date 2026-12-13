@@ -2,322 +2,48 @@
   "files": [
     {
       "file": "Accord.png",
-      "name": ["Ms. Accord", "", ""],
+      "name": [
+        "Ms. Accord",
+        "",
+        ""
+      ],
       "alias": "Accord",
       "gender": "Female",
-      "age": 28,
+      "age": 58,
       "hometown": "Primp Town",
       "occupation": "Magic School Teacher",
       "quote": "You can't beat the teacher!",
-      "disableShowmances": false
-    },
-    {
-      "file": "Ally.png",
-      "name": ["Ally", "", ""],
-      "alias": "Ally",
-      "gender": "Female",
-      "age": 18,
-      "hometown": "Puyo World",
-      "occupation": "Adventurer",
-      "quote": "Love is the greatest magic of all!",
-      "disableShowmances": false
-    },
-    {
-      "file": "Amitie.png",
-      "name": ["Amitie", "", ""],
-      "alias": "Amitie",
-      "gender": "Female",
-      "age": 18,
-      "hometown": "Primp Town",
-      "occupation": "Magic Student",
-      "quote": "I'm gonna become a wonderful magic user!",
-      "disableShowmances": false
-    },
-    {
-      "file": "Arle.png",
-      "name": ["Arle", "", "Nadja"],
-      "alias": "Arle",
-      "gender": "Female",
-      "age": 18,
-      "hometown": "Primp Town",
-      "occupation": "Magician",
-      "quote": "Bayoen!",
-      "disableShowmances": false
-    },
-    {
-      "file": "Carbuncle.png",
-      "name": ["Carbuncle", "", ""],
-      "alias": "Carby",
-      "gender": "Other",
-      "age": 18,
-      "hometown": "Primp Town",
-      "occupation": "Mascot",
-      "quote": "Gu-gu-gu!",
-      "disableShowmances": true
-    },
-    {
-      "file": "Donguri Gaeru.png",
-      "name": ["Donguri Gaeru", "", ""],
-      "alias": "Acorn Frog",
-      "gender": "Male",
-      "age": 18,
-      "hometown": "Primp Forest",
-      "occupation": "Forest Dweller",
-      "quote": "Kero!",
-      "disableShowmances": true
-    },
-    {
-      "file": "Draco.png",
-      "name": ["Draco", "", "Centauros"],
-      "alias": "Draco",
-      "gender": "Female",
-      "age": 18,
-      "hometown": "Dragon Village",
-      "occupation": "Beauty Pageant Contestant",
-      "quote": "Gao! I'm the cutest of them all!",
-      "disableShowmances": false
-    },
-    {
-      "file": "Ecolo.png",
-      "name": ["Ecolo", "", ""],
-      "alias": "Ecolo",
-      "gender": "Other",
-      "age": 99,
-      "hometown": "Spacetime",
-      "occupation": "Dimensional Traveler",
-      "quote": "Ooh, looks like fun!",
-      "disableShowmances": true
-    },
-    {
-      "file": "Feli.png",
-      "name": ["Feli", "", ""],
-      "alias": "Feli",
-      "gender": "Female",
-      "age": 18,
-      "hometown": "Primp Town",
-      "occupation": "Fortune Teller",
-      "quote": "The stars foretell your defeat...",
-      "disableShowmances": false
-    },
-    {
-      "file": "Harpy.png",
-      "name": ["Harpy", "", ""],
-      "alias": "Harpy",
-      "gender": "Female",
-      "age": 19,
-      "hometown": "Sky Valley",
-      "occupation": "Tone-Deaf Singer",
-      "quote": "La-la-laaa~!",
-      "disableShowmances": false
-    },
-    {
-      "file": "Klug.png",
-      "name": ["Klug", "", ""],
-      "alias": "Klug",
-      "gender": "Male",
-      "age": 18,
-      "hometown": "Primp Town",
-      "occupation": "Honor Student",
-      "quote": "Behold the power of my intellect!",
-      "disableShowmances": false
-    },
-    {
-      "file": "Lemres.png",
-      "name": ["Lemres", "", ""],
-      "alias": "Lemres",
-      "gender": "Male",
-      "age": 21,
-      "hometown": "Primp Town",
-      "occupation": "Comet Warlock",
-      "quote": "Would you like some candy?",
-      "disableShowmances": false
-    },
-    {
-      "file": "Lidelle.png",
-      "name": ["Lidelle", "", ""],
-      "alias": "Lidelle",
-      "gender": "Female",
-      "age": 18,
-      "hometown": "Primp Town",
-      "occupation": "Magic Student",
-      "quote": "U-um, please don't stare at my horns...",
-      "disableShowmances": false
-    },
-    {
-      "file": "Maguro.png",
-      "name": ["Maguro", "", "Sasaki"],
-      "alias": "Maguro",
-      "gender": "Male",
-      "age": 18,
-      "hometown": "Suzuran",
-      "occupation": "Fishmonger's Son",
-      "quote": "Stay stylish, everyone!",
-      "disableShowmances": false
-    },
-    {
-      "file": "Ocean Prince.png",
-      "name": ["Ocean Prince", "", ""],
-      "alias": "Prince Salde",
-      "gender": "Male",
-      "age": 18,
-      "hometown": "Ocean Kingdom",
-      "occupation": "Royalty",
-      "quote": "Bow before your future king!",
-      "disableShowmances": true
-    },
-    {
-      "file": "Onion Pixy.png",
-      "name": ["Onion Pixy", "", ""],
-      "alias": "Oni",
-      "gender": "Male",
-      "age": 18,
-      "hometown": "Primp Forest",
-      "occupation": "Forest Pixie",
-      "quote": "Oni-on!",
-      "disableShowmances": true
-    },
-    {
-      "file": "Raffina.png",
-      "name": ["Raffina", "", ""],
-      "alias": "Raffina",
-      "gender": "Female",
-      "age": 18,
-      "hometown": "Primp Town",
-      "occupation": "Martial Artist",
-      "quote": "Ohoho! Know your place!",
-      "disableShowmances": false
-    },
-    {
-      "file": "Rafisol.png",
-      "name": ["Rafisol", "", ""],
-      "alias": "Rafisol",
-      "gender": "Female",
-      "age": 18,
-      "hometown": "Puyo World",
-      "occupation": "Entity of Darkness",
-      "quote": "What is this feeling...?",
-      "disableShowmances": false
-    },
-    {
-      "file": "Ragnus.png",
-      "name": ["Ragnus", "", "Bisashi"],
-      "alias": "Ragnus",
-      "gender": "Male",
-      "age": 22,
-      "hometown": "Hero's Kingdom",
-      "occupation": "Hero",
-      "quote": "Evil shall never prevail!",
-      "disableShowmances": false
-    },
-    {
-      "file": "Ringo.png",
-      "name": ["Ringo", "", "Andou"],
-      "alias": "Ringo",
-      "gender": "Female",
-      "age": 18,
-      "hometown": "Suzuran",
-      "occupation": "Physics Club Member",
-      "quote": "Sine, cosine, tangent!",
-      "disableShowmances": false
-    },
-    {
-      "file": "Risukuma.png",
-      "name": ["Risukuma", "", ""],
-      "alias": "Risukuma",
-      "gender": "Male",
-      "age": 19,
-      "hometown": "Suzuran",
-      "occupation": "Chemistry Club President",
-      "quote": "Love is a chemical reaction!",
-      "disableShowmances": false
-    },
-    {
-      "file": "Rulue.png",
-      "name": ["Rulue", "", ""],
-      "alias": "Rulue",
-      "gender": "Female",
-      "age": 20,
-      "hometown": "Satan's Castle",
-      "occupation": "Fighting Queen",
-      "quote": "I am the future Queen of Darkness!",
-      "disableShowmances": false
-    },
-    {
-      "file": "Satan.png",
-      "name": ["Satan", "", ""],
-      "alias": "Dark Prince",
-      "gender": "Male",
-      "age": 99,
-      "hometown": "Dark Castle",
-      "occupation": "Dark Prince",
-      "quote": "Arle, my beloved!",
-      "disableShowmances": false
-    },
-    {
-      "file": "Schezo.png",
-      "name": ["Schezo", "", "Wegey"],
-      "alias": "Schezo",
-      "gender": "Male",
-      "age": 24,
-      "hometown": "Dark Forest",
-      "occupation": "Dark Wizard",
-      "quote": "I want you!",
-      "disableShowmances": false
-    },
-    {
-      "file": "Serilly.png",
-      "name": ["Serilly", "", ""],
-      "alias": "Serilly",
-      "gender": "Female",
-      "age": 18,
-      "hometown": "Deep Sea",
-      "occupation": "Mermaid",
-      "quote": "P-please don't eat me!",
-      "disableShowmances": false
-    },
-    {
-      "file": "Sig.png",
-      "name": ["Sig", "", ""],
-      "alias": "Sig",
-      "gender": "Male",
-      "age": 18,
-      "hometown": "Primp Town",
-      "occupation": "Bug Catcher",
-      "quote": "Huh? Oh... okay.",
-      "disableShowmances": false
-    },
-    {
-      "file": "Suketoudara.png",
-      "name": ["Suketoudara", "", ""],
-      "alias": "Suketoudara",
-      "gender": "Male",
-      "age": 25,
-      "hometown": "Ocean Depths",
-      "occupation": "Dancer",
-      "quote": "Watch my groovy moves!",
-      "disableShowmances": false
-    },
-    {
-      "file": "Witch.png",
-      "name": ["Witch", "", ""],
-      "alias": "Witch",
-      "gender": "Female",
-      "age": 19,
-      "hometown": "Magic Forest",
-      "occupation": "Potion Maker",
-      "quote": "Ohohoho! Taste my latest brew!",
-      "disableShowmances": false
-    },
-    {
-      "file": "Yu & Rei.png",
-      "name": ["Yu & Rei", "", ""],
-      "alias": "Ghost Twins",
-      "gender": "Other",
-      "age": 18,
-      "hometown": "Haunted Mansion",
-      "occupation": "Ghostly Duo",
-      "quote": "Quiz time! Ready or not!",
-      "disableShowmances": true
+      "personality": "Mysterious",
+      "archetype": "Schoolteacher",
+      "stats": {
+        "physical": 3,
+        "mental": 8,
+        "stamina": 3,
+        "charisma": 6,
+        "temper": 7,
+        "luck": 3
+      },
+      "traits": [0.65, 0.3, -0.6, 0.5, 0.9, 0.15, -0.45, -0.5],
+      "intruder": {
+        "isIntruder": false,
+        "introWeek": 2
+      },
+      "disableShowmances": false,
+      "attractedTo": ["Male", "Female", "Non-Binary"],
+      "secretTwin": {
+        "isTwin": false,
+        "isPrimaryTwin": false,
+        "twinPartner": null,
+        "twinEntryEpisode": 5,
+        "twinEntryCancelled": false,
+        "twinEntryWeek": 5
+      },
+      "popularity": {
+        "fame": null,
+        "popularity": 50,
+        "startPopularity": null,
+        "_popTouched": false
+      }
     }
   ]
 }
