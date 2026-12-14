@@ -726,6 +726,558 @@
       "attractedTo": [
         "Female"
       ]
+    },
+    {
+      "file": "Akira Shinobu.png",
+      "name": [
+        "Akira",
+        "",
+        "Shinobu"
+      ],
+      "gender": "Female",
+      "age": 15,
+      "hometown": "Kamihama City",
+      "occupation": "High School Student / Karate Practitioner",
+      "quote": "A fair fight means winning comps with my own two hands—no dirty tricks!",
+      "personality": "Courageous",
+      "archetype": "Hero",
+      "stats": {
+        "physical": 8,
+        "mental": 4,
+        "stamina": 7,
+        "charisma": 5,
+        "temper": 3,
+        "luck": 3
+      },
+      "traits": [
+        0.75,
+        0.9,
+        0.9,
+        0.85,
+        0.6,
+        -0.5,
+        0.85,
+        0.25
+      ],
+      "disableShowmances": false,
+      "attractedTo": [
+        "Female"
+      ]
+    },
+    {
+      "file": "Kako Natsume.png",
+      "name": [
+        "Kako",
+        "",
+        "Natsume"
+      ],
+      "gender": "Female",
+      "age": 14,
+      "hometown": "Kamihama City",
+      "occupation": "Middle School Student / Bookstore Helper",
+      "quote": "Just like in my favorite books, quiet determination can turn the whole story around!",
+      "personality": "Reserved",
+      "archetype": "Bookworm",
+      "stats": {
+        "physical": 3,
+        "mental": 7,
+        "stamina": 5,
+        "charisma": 6,
+        "temper": 2,
+        "luck": 7
+      },
+      "traits": [
+        0.85,
+        0.9,
+        0.9,
+        0.9,
+        0.7,
+        -0.8,
+        0.8,
+        -0.45
+      ],
+      "disableShowmances": false,
+      "attractedTo": [
+        "Female"
+      ]
+    },
+    {
+      "file": "Nanaka Tokiwa.png",
+      "name": [
+        "Nanaka",
+        "",
+        "Tokiwa"
+      ],
+      "gender": "Female",
+      "age": 16,
+      "hometown": "Kamihama City",
+      "occupation": "High School Student / Ikebana Heir",
+      "quote": "Every alliance in this house is a flower arrangement—and I know which stems to prune.",
+      "personality": "Strategic",
+      "archetype": "Mastermind",
+      "stats": {
+        "physical": 6,
+        "mental": 8,
+        "stamina": 5,
+        "charisma": 7,
+        "temper": 2,
+        "luck": 2
+      },
+      "traits": [
+        0.35,
+        0.85,
+        -0.25,
+        0.75,
+        0.9,
+        0.25,
+        -0.55,
+        -0.3
+      ],
+      "disableShowmances": false,
+      "attractedTo": [
+        "Female"
+      ]
+    },
+    {
+      "file": "Meiyui Chun.png",
+      "name": [
+        "Meiyui",
+        "",
+        "Chun"
+      ],
+      "gender": "Female",
+      "age": 16,
+      "hometown": "Kamihama City",
+      "occupation": "High School Student / Martial Artist",
+      "quote": "Break the code of honor in this house, and you will answer to my claws!",
+      "personality": "Rigid",
+      "archetype": "Iron Matron",
+      "stats": {
+        "physical": 8,
+        "mental": 5,
+        "stamina": 7,
+        "charisma": 4,
+        "temper": 4,
+        "luck": 2
+      },
+      "traits": [
+        0.45,
+        0.95,
+        0.9,
+        0.75,
+        0.6,
+        0.15,
+        0.35,
+        0.25
+      ],
+      "disableShowmances": false,
+      "attractedTo": [
+        "Female"
+      ]
+    },
+    {
+      "file": "Ayame Mikuri.png",
+      "name": [
+        "Ayame",
+        "",
+        "Mikuri"
+      ],
+      "gender": "Female",
+      "age": 12,
+      "hometown": "Kamihama City",
+      "occupation": "Elementary School Student / Azalea House Resident",
+      "quote": "I'm gonna punch my way to the finale—nobody messes with my Azalea family!",
+      "personality": "Energetic",
+      "archetype": "Firecracker",
+      "stats": {
+        "physical": 7,
+        "mental": 3,
+        "stamina": 7,
+        "charisma": 6,
+        "temper": 5,
+        "luck": 2
+      },
+      "traits": [
+        0.8,
+        0.95,
+        0.9,
+        0.7,
+        -0.35,
+        0.2,
+        0.75,
+        0.85
+      ],
+      "disableShowmances": true
+    },
+    {
+      "file": "Hazuki Yusa.png",
+      "name": [
+        "Hazuki",
+        "",
+        "Yusa"
+      ],
+      "gender": "Female",
+      "age": 17,
+      "hometown": "Kamihama City",
+      "occupation": "High School Student / Azalea House Resident",
+      "quote": "Every house needs someone keeping the peace—and making sure my family makes Final Three.",
+      "personality": "Adaptable",
+      "archetype": "Fixer",
+      "stats": {
+        "physical": 4,
+        "mental": 7,
+        "stamina": 5,
+        "charisma": 8,
+        "temper": 2,
+        "luck": 4
+      },
+      "traits": [
+        0.85,
+        0.9,
+        0.65,
+        0.9,
+        0.8,
+        -0.5,
+        0.55,
+        -0.25
+      ],
+      "disableShowmances": false,
+      "attractedTo": [
+        "Female"
+      ]
+    },
+    {
+      "file": "Konoha Shizumi.png",
+      "name": [
+        "Konoha",
+        "",
+        "Shizumi"
+      ],
+      "gender": "Female",
+      "age": 17,
+      "hometown": "Kamihama City",
+      "occupation": "High School Student / Azalea House Resident",
+      "quote": "As long as Hazuki and Ayame are safe, I don't care who I have to defeat in this house.",
+      "personality": "Rigid",
+      "archetype": "Den Mother",
+      "stats": {
+        "physical": 8,
+        "mental": 5,
+        "stamina": 7,
+        "charisma": 3,
+        "temper": 5,
+        "luck": 2
+      },
+      "traits": [
+        0.2,
+        0.95,
+        0.85,
+        0.4,
+        0.55,
+        0.15,
+        -0.65,
+        0.2
+      ],
+      "disableShowmances": false,
+      "attractedTo": [
+        "Female"
+      ]
+    },
+    {
+      "file": "Hanna Sarasa.png",
+      "name": [
+        "Hanna",
+        "",
+        "Sarasa"
+      ],
+      "gender": "Female",
+      "age": 15,
+      "hometown": "Kamihama City",
+      "occupation": "High School Student",
+      "quote": "You can't escape a bad reputation in this house—so why not watch everyone burn together?",
+      "personality": "Eccentric",
+      "archetype": "Lone Wolf",
+      "stats": {
+        "physical": 6,
+        "mental": 3,
+        "stamina": 8,
+        "charisma": 4,
+        "temper": 3,
+        "luck": 6
+      },
+      "traits": [
+        -0.8,
+        -0.5,
+        -0.7,
+        -0.30000000000000004,
+        0.6000000000000001,
+        0.7,
+        -0.9,
+        0.8999999999999999
+      ],
+      "disableShowmances": false,
+      "attractedTo": [
+        "Female"
+      ]
+    },
+    {
+      "file": "Konomi Haruna.png",
+      "name": [
+        "Konomi",
+        "",
+        "Haruna"
+      ],
+      "gender": "Female",
+      "age": 16,
+      "hometown": "Kamihama City",
+      "occupation": "High School Student / Florist",
+      "quote": "Everyone in this house is like a rare flower—and I'm going to help all of us bloom!",
+      "personality": "Friendly",
+      "archetype": "Sunshine",
+      "stats": {
+        "physical": 3,
+        "mental": 5,
+        "stamina": 5,
+        "charisma": 8,
+        "temper": 2,
+        "luck": 7
+      },
+      "traits": [
+        0.9,
+        0.85,
+        0.85,
+        0.9,
+        0.65,
+        -0.65,
+        0.8,
+        0.2
+      ],
+      "disableShowmances": false,
+      "attractedTo": [
+        "Female"
+      ]
+    },
+    {
+      "file": "Kuroe.png",
+      "name": [
+        "Kuroe",
+        "",
+        ""
+      ],
+      "gender": "Female",
+      "age": 15,
+      "hometown": "Takarazaki City",
+      "occupation": "Middle School Student",
+      "quote": "I just want to survive the week without getting caught in anyone else's crossfire.",
+      "personality": "Avoidant",
+      "archetype": "Under-the-Radar",
+      "stats": {
+        "physical": 5,
+        "mental": 5,
+        "stamina": 6,
+        "charisma": 6,
+        "temper": 5,
+        "luck": 3
+      },
+      "traits": [
+        0.55,
+        0.45,
+        0.5,
+        0.75,
+        -0.35,
+        -0.65,
+        -0.25,
+        -0.3
+      ],
+      "disableShowmances": false,
+      "attractedTo": [
+        "Female"
+      ]
+    },
+    {
+      "file": "Mito Aino.png",
+      "name": [
+        "Mito",
+        "",
+        "Aino"
+      ],
+      "gender": "Female",
+      "age": 14,
+      "hometown": "Kamihama City",
+      "occupation": "Middle School Student / Daito Apartment Resident",
+      "quote": "Everyone in this house is gonna be best friends before the finale—just watch!",
+      "personality": "Optimistic",
+      "archetype": "Social Butterfly",
+      "stats": {
+        "physical": 6,
+        "mental": 4,
+        "stamina": 6,
+        "charisma": 8,
+        "temper": 2,
+        "luck": 4
+      },
+      "traits": [
+        0.95,
+        0.95,
+        0.9,
+        0.9,
+        0.45,
+        -0.75,
+        0.9,
+        0.45
+      ],
+      "disableShowmances": false,
+      "attractedTo": [
+        "Female"
+      ]
+    },
+    {
+      "file": "Reira Ibuki.png",
+      "name": [
+        "Reira",
+        "",
+        "Ibuki"
+      ],
+      "gender": "Female",
+      "age": 14,
+      "hometown": "Kamihama City",
+      "occupation": "Middle School Student / Daito Apartment Resident",
+      "quote": "Even if I'm the quiet one in the house, I won't let anyone hurt my friends!",
+      "personality": "Cooperative",
+      "archetype": "Peacemaker",
+      "stats": {
+        "physical": 4,
+        "mental": 6,
+        "stamina": 5,
+        "charisma": 7,
+        "temper": 3,
+        "luck": 5
+      },
+      "traits": [
+        0.85,
+        0.9,
+        0.85,
+        0.9,
+        0.55,
+        -0.75,
+        0.75,
+        -0.3
+      ],
+      "disableShowmances": false,
+      "attractedTo": [
+        "Female"
+      ]
+    },
+    {
+      "file": "Seika Kumi.png",
+      "name": [
+        "Seika",
+        "",
+        "Kumi"
+      ],
+      "gender": "Female",
+      "age": 14,
+      "hometown": "Kamihama City",
+      "occupation": "Middle School Student / Daito Apartment Resident",
+      "quote": "I'm not good at big speeches... I'll just do my best quietly from the sidelines.",
+      "personality": "Reserved",
+      "archetype": "Wallflower",
+      "stats": {
+        "physical": 5,
+        "mental": 6,
+        "stamina": 6,
+        "charisma": 4,
+        "temper": 3,
+        "luck": 6
+      },
+      "traits": [
+        0.7,
+        0.9,
+        0.85,
+        0.8,
+        0.45,
+        -0.8,
+        0.55,
+        -0.65
+      ],
+      "disableShowmances": false,
+      "attractedTo": [
+        "Female"
+      ]
+    },
+    {
+      "file": "Rika Ayano.png",
+      "name": [
+        "Rika",
+        "",
+        "Ayano"
+      ],
+      "gender": "Female",
+      "age": 15,
+      "hometown": "Kamihama City",
+      "occupation": "High School Student",
+      "quote": "Why fight when you can charm the whole house—and maybe start a little showmance along the way?",
+      "personality": "Charismatic",
+      "archetype": "Social Butterfly",
+      "stats": {
+        "physical": 3,
+        "mental": 5,
+        "stamina": 4,
+        "charisma": 9,
+        "temper": 3,
+        "luck": 6
+      },
+      "traits": [
+        0.9,
+        0.85,
+        0.75,
+        0.85,
+        0.55,
+        0.2,
+        0.8,
+        0.6
+      ],
+      "disableShowmances": false,
+      "attractedTo": [
+        "Female"
+      ]
+    },
+    {
+      "file": "Ren Isuzu.png",
+      "name": [
+        "Ren",
+        "",
+        "Isuzu"
+      ],
+      "gender": "Female",
+      "age": 14,
+      "hometown": "Kamihama City",
+      "occupation": "Middle School Student",
+      "quote": "I'm not good at speaking up... so I'll just silently protect my partner from the shadows.",
+      "personality": "Reserved",
+      "archetype": "Wallflower",
+      "stats": {
+        "physical": 6,
+        "mental": 5,
+        "stamina": 6,
+        "charisma": 4,
+        "temper": 3,
+        "luck": 6
+      },
+      "traits": [
+        0.75,
+        0.95,
+        0.9,
+        0.8,
+        0.35,
+        -0.85,
+        0.65,
+        -0.75
+      ],
+      "disableShowmances": false,
+      "attractedTo": [
+        "Female"
+      ]
     }
   ]
 }
