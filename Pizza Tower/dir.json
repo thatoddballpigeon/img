@@ -1,0 +1,656 @@
+{
+    "files": [
+        {
+            "file": "Peppino Spaghetti.png",
+            "name": [
+                "Peppino",
+                "",
+                "Spaghetti"
+            ],
+            "gender": "Male",
+            "age": 42,
+            "hometown": "",
+            "occupation": "Pizzeria Owner & Chef",
+            "quote": "I'm-a winning that grand prize to pay off my pizzeria debt, even if this house gives me a heart attack!",
+            "personality": "Neurotic",
+            "archetype": "Hot Mess",
+            "stats": {
+                "physical": 9,
+                "mental": 3,
+                "stamina": 8,
+                "charisma": 2,
+                "temper": 6,
+                "luck": 2
+            },
+            "traits": [
+                0.2,
+                0.8,
+                0.9,
+                0.1,
+                -1.0,
+                -0.4,
+                -0.6,
+                1.0
+            ],
+            "disableShowmances": false,
+            "attractedTo": [
+                "Female"
+            ]
+        },
+        {
+            "file": "Gustavo.png",
+            "name": [
+                "Gustavo",
+                "",
+                ""
+            ],
+            "alias": "Gustavo",
+            "gender": "Male",
+            "age": 38,
+            "hometown": "Pizza Town",
+            "occupation": "Chef & Adventurer",
+            "quote": "Don't-a worry, Peppino, I've got your back!",
+            "personality": "Reliable",
+            "archetype": "Loyal Ally",
+            "stats": {
+                "physical": 6,
+                "mental": 6,
+                "stamina": 6,
+                "charisma": 6,
+                "temper": 2,
+                "luck": 4
+            },
+            "traits": [
+                0.9,
+                1.0,
+                0.8,
+                0.9,
+                0.7,
+                -0.6,
+                0.8,
+                -0.3
+            ],
+            "disableShowmances": false,
+            "attractedTo": [
+                "Female"
+            ]
+        },
+        {
+            "file": "The Noise.png",
+            "name": [
+                "Theodore",
+                "",
+                "Noise"
+            ],
+            "alias": "The Noise",
+            "gender": "Male",
+            "age": 30,
+            "hometown": "",
+            "occupation": "TV Host & Menace",
+            "quote": "Forget the prize money—I'm here to ruin everyone's game and get maximum screen time. Woag!",
+            "personality": "Mischievous",
+            "archetype": "Chaos Agent",
+            "stats": {
+                "physical": 6,
+                "mental": 4,
+                "stamina": 7,
+                "charisma": 5,
+                "temper": 5,
+                "luck": 3
+            },
+            "traits": [
+                -0.5,
+                -0.3,
+                -0.2,
+                -0.7,
+                -0.6,
+                0.9,
+                -0.8,
+                1.0
+            ],
+            "disableShowmances": false,
+            "attractedTo": [
+                "Female"
+            ]
+        },
+        {
+            "file": "Pepperman.png",
+            "name": [
+                "Phil",
+                "",
+                "Pepperman"
+            ],
+            "alias": "Pepperman",
+            "gender": "Male",
+            "age": 34,
+            "hometown": "",
+            "occupation": "Artist & Sculptor",
+            "quote": "I'm the obvious centerpiece of this season—the cameras, the alliances, and the finale night belong to me!",
+            "personality": "Arrogant",
+            "archetype": "Showman",
+            "stats": {
+                "physical": 7,
+                "mental": 4,
+                "stamina": 5,
+                "charisma": 4,
+                "temper": 7,
+                "luck": 3
+            },
+            "traits": [
+                -0.3,
+                -0.2,
+                0.5,
+                -0.5,
+                -0.6,
+                1.0,
+                -0.4,
+                0.9
+            ],
+            "disableShowmances": false,
+            "attractedTo": [
+                "Female"
+            ]
+        },
+        {
+            "file": "The Vigilante.png",
+            "name": [
+                "Vigert",
+                "Ebenezer",
+                "Lantte"
+            ],
+            "alias": "The Vigilante",
+            "gender": "Male",
+            "age": 32,
+            "hometown": "Fun Farm",
+            "occupation": "Bounty Hunter & Sheriff",
+            "quote": "I play this game with honor, straight shootin', and zero tolerance for snakes in the grass.",
+            "personality": "Stoic",
+            "archetype": "Hero",
+            "stats": {
+                "physical": 6,
+                "mental": 6,
+                "stamina": 6,
+                "charisma": 4,
+                "temper": 4,
+                "luck": 4
+            },
+            "traits": [
+                0.1,
+                0.9,
+                1.0,
+                0.4,
+                0.6,
+                -0.2,
+                -0.3,
+                -0.4
+            ],
+            "disableShowmances": false,
+            "attractedTo": [
+                "Female"
+            ]
+        },
+        {
+            "file": "Fake Peppino.png",
+            "name": [
+                "Peppino",
+                "",
+                "Spaghetti"
+            ],
+            "alias": "Fake Peppino",
+            "gender": "Male",
+            "age": 0,
+            "hometown": "",
+            "occupation": "Totally Real Pizzeria Chef",
+            "quote": "*wet slapping noises, distorted Peppino scream, and violent jaw clicking*",
+            "personality": "Erratic",
+            "archetype": "Mimic",
+            "stats": {
+                "physical": 9,
+                "mental": 1,
+                "stamina": 9,
+                "charisma": 1,
+                "temper": 7,
+                "luck": 3
+            },
+            "traits": [
+                -0.4,
+                0.0,
+                -1.0,
+                -0.5,
+                -0.8,
+                -0.2,
+                -0.7,
+                0.9
+            ],
+            "disableShowmances": true
+        },
+        {
+            "file": "Noisette.png",
+            "name": [
+                "Noisette",
+                "",
+                ""
+            ],
+            "gender": "Female",
+            "age": 29,
+            "hometown": "Noise City",
+            "occupation": "Cafe Owner",
+            "quote": "I'm serving up sweet treats, sweet alliances, and keeping my little Noise-y out of trouble!",
+            "personality": "Playful",
+            "archetype": "Sweetheart",
+            "stats": {
+                "physical": 5,
+                "mental": 5,
+                "stamina": 6,
+                "charisma": 7,
+                "temper": 3,
+                "luck": 4
+            },
+            "traits": [
+                0.9,
+                0.8,
+                0.7,
+                0.8,
+                0.5,
+                -0.1,
+                0.6,
+                0.7
+            ],
+            "disableShowmances": false,
+            "attractedTo": [
+                "Male"
+            ]
+        },
+        {
+            "file": "Mr. Stick.png",
+            "name": [
+                "Scott",
+                "\"Snitch\"",
+                "Stick"
+            ],
+            "alias": "Mr. Stick",
+            "gender": "Male",
+            "age": 45,
+            "hometown": "",
+            "occupation": "Entrepreneur",
+            "quote": "Everything in this house has a price—alliances, votes, safety—and I'm always taking a cut!",
+            "personality": "Greedy",
+            "archetype": "Opportunist",
+            "stats": {
+                "physical": 3,
+                "mental": 7,
+                "stamina": 4,
+                "charisma": 7,
+                "temper": 3,
+                "luck": 6
+            },
+            "traits": [
+                -0.3,
+                -0.8,
+                -0.7,
+                0.3,
+                0.4,
+                0.7,
+                -0.8,
+                0.5
+            ],
+            "disableShowmances": false,
+            "attractedTo": [
+                "Female"
+            ]
+        },
+        {
+            "file": "Brick.png",
+            "name": [
+                "Brick",
+                "",
+                ""
+            ],
+            "gender": "Female",
+            "age": 5,
+            "hometown": "",
+            "occupation": "Stupid Rat",
+            "quote": "*loud rat squeak, kicks a bowling ball across the backyard, and takes a nap*",
+            "personality": "Casual",
+            "archetype": "Tank",
+            "stats": {
+                "physical": 8,
+                "mental": 3,
+                "stamina": 7,
+                "charisma": 5,
+                "temper": 3,
+                "luck": 4
+            },
+            "traits": [
+                0.8,
+                1.0,
+                0.9,
+                0.8,
+                0.6,
+                -0.8,
+                0.7,
+                -0.4
+            ],
+            "disableShowmances": true
+        },
+        {
+            "file": "Gerome.png",
+            "name": [
+                "Gerome",
+                "",
+                ""
+            ],
+            "gender": "Male",
+            "age": 48,
+            "hometown": "",
+            "occupation": "Janitor",
+            "quote": "I'm just here to clean up everyone else's messes, unlock a few hidden advantages, and clock out with the check.",
+            "personality": "Gloomy",
+            "archetype": "Workhorse",
+            "stats": {
+                "physical": 4,
+                "mental": 6,
+                "stamina": 6,
+                "charisma": 3,
+                "temper": 4,
+                "luck": 7
+            },
+            "traits": [
+                0.1,
+                0.8,
+                0.9,
+                0.7,
+                0.6,
+                -0.7,
+                0.2,
+                -0.8
+            ],
+            "disableShowmances": false,
+            "attractedTo": [
+                "Female"
+            ]
+        },
+        {
+            "file": "Snick.png",
+            "name": [
+                "Snick",
+                "the",
+                "Porcupine"
+            ],
+            "gender": "Male",
+            "age": 19,
+            "hometown": "",
+            "occupation": "It's Him",
+            "quote": "It's me. I'm gonna blaze through these endurance comps, kick back, and win this thing.",
+            "personality": "Cool",
+            "archetype": "Free Spirit",
+            "stats": {
+                "physical": 7,
+                "mental": 4,
+                "stamina": 9,
+                "charisma": 4,
+                "temper": 2,
+                "luck": 4
+            },
+            "traits": [
+                0.3,
+                0.5,
+                0.8,
+                0.4,
+                0.9,
+                0.2,
+                0.3,
+                -0.7
+            ],
+            "disableShowmances": true
+        },
+        {
+            "file": "Pizzaface.png",
+            "name": [
+                "Pizzaface",
+                "",
+                ""
+            ],
+            "gender": "Male",
+            "age": 50,
+            "hometown": "",
+            "occupation": "Tower Overseer",
+            "quote": "Time's ticking, houseguests—when the clock hits zero, your game is finished!",
+            "personality": "Aggressive",
+            "archetype": "Dictator",
+            "stats": {
+                "physical": 7,
+                "mental": 6,
+                "stamina": 6,
+                "charisma": 2,
+                "temper": 6,
+                "luck": 3
+            },
+            "traits": [
+                -0.9,
+                -0.5,
+                0.3,
+                -0.8,
+                0.2,
+                0.9,
+                -0.9,
+                0.8
+            ],
+            "disableShowmances": true
+        },
+        {
+            "file": "Pizzahead.png",
+            "name": [
+                "Pizzahead",
+                "",
+                ""
+            ],
+            "gender": "Male",
+            "age": 35,
+            "hometown": "",
+            "occupation": "Tower Mastermind",
+            "quote": "Why play a normal game when I can pull all the strings, drop anvils on your alliances, and laugh the whole way to finale night?!",
+            "personality": "Goofy",
+            "archetype": "Mastermind",
+            "stats": {
+                "physical": 6,
+                "mental": 7,
+                "stamina": 5,
+                "charisma": 6,
+                "temper": 3,
+                "luck": 3
+            },
+            "traits": [
+                -0.4,
+                -0.9,
+                -0.8,
+                -0.6,
+                0.5,
+                0.8,
+                -0.9,
+                1.0
+            ],
+            "disableShowmances": false,
+            "attractedTo": [
+                "Female"
+            ]
+        },
+        {
+            "file": "Pillar John.png",
+            "name": [
+                "Pillar",
+                "",
+                "John"
+            ],
+            "alias": "John",
+            "gender": "Male",
+            "age": 46,
+            "hometown": "",
+            "occupation": "Tower Caretaker",
+            "quote": "I'm done standing around in the background—now that I'm back on my feet, I'm playing to win for me and my brother Gerome!",
+            "personality": "Friendly",
+            "archetype": "Hero",
+            "stats": {
+                "physical": 8,
+                "mental": 5,
+                "stamina": 6,
+                "charisma": 5,
+                "temper": 3,
+                "luck": 3
+            },
+            "traits": [
+                0.8,
+                0.9,
+                0.9,
+                0.8,
+                0.7,
+                -0.4,
+                0.6,
+                0.4
+            ],
+            "disableShowmances": false,
+            "attractedTo": [
+                "Female"
+            ]
+        },
+        {
+            "file": "The Doise.png",
+            "name": [
+                "The Doise",
+                "",
+                ""
+            ],
+            "gender": "Male",
+            "age": 30,
+            "hometown": "",
+            "occupation": "Bootleg",
+            "quote": "I'm totally the real deal—just watch me chuck these rocks at the competition and cruise straight to... wait, who's that purple guy behind me?",
+            "personality": "Delusional",
+            "archetype": "First Boot",
+            "stats": {
+                "physical": 5,
+                "mental": 4,
+                "stamina": 5,
+                "charisma": 4,
+                "temper": 6,
+                "luck": 6
+            },
+            "traits": [
+                -0.4,
+                -0.5,
+                -0.8,
+                -0.5,
+                -0.4,
+                0.7,
+                -0.6,
+                0.8
+            ],
+            "disableShowmances": false,
+            "attractedTo": [
+                "Female"
+            ]
+        },
+        {
+            "file": "Peddito.png",
+            "name": [
+                "Peddito",
+                "",
+                ""
+            ],
+            "gender": "Male",
+            "age": 0,
+            "hometown": "",
+            "occupation": "Vengeful Apparition",
+            "quote": "*floats silently through the wall, staring dead-eyed directly at The Doise*",
+            "personality": "Mysterious",
+            "archetype": "Stalker",
+            "stats": {
+                "physical": 9,
+                "mental": 4,
+                "stamina": 8,
+                "charisma": 1,
+                "temper": 6,
+                "luck": 2
+            },
+            "traits": [
+                -0.8,
+                0.0,
+                0.5,
+                -0.7,
+                0.6,
+                -0.3,
+                -0.9,
+                0.4
+            ],
+            "disableShowmances": true
+        },
+        {
+            "file": "Pizza Granny.png",
+            "name": [
+                "Pizza Granny",
+                "",
+                ""
+            ],
+            "gender": "Female",
+            "age": 82,
+            "hometown": "Pizza Tower",
+            "occupation": "Tutorial Guide",
+            "quote": "Here's a free tip for the houseguests: press the button to get evicted, because none of you know how to play this game!",
+            "personality": "Sarcastic",
+            "archetype": "Old Soul",
+            "stats": {
+                "physical": 2,
+                "mental": 8,
+                "stamina": 3,
+                "charisma": 6,
+                "temper": 4,
+                "luck": 7
+            },
+            "traits": [
+                -0.2,
+                0.1,
+                0.9,
+                -0.3,
+                0.8,
+                0.4,
+                -0.5,
+                -0.4
+            ],
+            "disableShowmances": true
+        },
+        {
+            "file": "Snotty.png",
+            "name": [
+                "Snotty",
+                "",
+                ""
+            ],
+            "gender": "Male",
+            "age": 12,
+            "hometown": "",
+            "occupation": "Good Boy",
+            "quote": "*blinks innocently in the corner of the living room—if anyone votes to evict him, America will never forgive them*",
+            "personality": "Innocent",
+            "archetype": "Sweetheart",
+            "stats": {
+                "physical": 1,
+                "mental": 4,
+                "stamina": 3,
+                "charisma": 10,
+                "temper": 2,
+                "luck": 10
+            },
+            "traits": [
+                1.0,
+                0.9,
+                1.0,
+                0.9,
+                0.8,
+                -1.0,
+                1.0,
+                -0.8
+            ],
+            "disableShowmances": true
+        }
+    ]
+}
