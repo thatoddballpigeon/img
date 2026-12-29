@@ -2577,6 +2577,636 @@
       "attractedTo": [
         "Female"
       ]
+    },
+    {
+      "file": "Olga.png",
+      "name": [
+        "Olga",
+        "",
+        ""
+      ],
+      "gender": "Female",
+      "age": 17,
+      "hometown": "Norway (11th Century)",
+      "occupation": "Tribal Chief's Daughter & Viking Warrior",
+      "quote": "Raise a horn to a worthy battle! I'll charge headfirst into every physical challenge, keep my shield up for the people I care about, and laugh right in the face of anyone trying to break my spirit.",
+      "personality": "Courageous",
+      "archetype": "Physical Threat",
+      "stats": {
+        "physical": 8,
+        "mental": 4,
+        "stamina": 7,
+        "charisma": 6,
+        "temper": 3,
+        "luck": 2
+      },
+      "traits": [
+        0.85,
+        0.8,
+        0.9,
+        0.75,
+        -0.5,
+        0.85,
+        -0.6,
+        0.7
+      ],
+      "disableShowmances": false,
+      "attractedTo": [
+        "Female"
+      ]
+    },
+    {
+      "file": "Gunhild.png",
+      "name": [
+        "Gunhild",
+        "",
+        ""
+      ],
+      "gender": "Female",
+      "age": 15,
+      "hometown": "Norway (11th Century)",
+      "occupation": "Viking Shieldmaiden",
+      "quote": "I don't need the spotlight or fancy words—I'll sharpen my axes, shadow my sister's back, and quietly cut down anyone scheming to bring her harm.",
+      "personality": "Reserved",
+      "archetype": "Devotee",
+      "stats": {
+        "physical": 7,
+        "mental": 5,
+        "stamina": 6,
+        "charisma": 4,
+        "temper": 5,
+        "luck": 3
+      },
+      "traits": [
+        0.85,
+        0.9,
+        0.8,
+        0.7,
+        -0.55,
+        0.75,
+        -0.75,
+        -0.65
+      ],
+      "disableShowmances": false,
+      "attractedTo": [
+        "Female"
+      ]
+    },
+    {
+      "file": "Ebony.png",
+      "name": [
+        "Ebony",
+        "",
+        ""
+      ],
+      "gender": "Female",
+      "age": 14,
+      "hometown": "Alexandria, Egypt (1st Century BC)",
+      "occupation": "Met Clan Priestess & Royal Servant",
+      "quote": "I was raised to kneel and obey without question, but inside this house, I'll decide my own allegiance—and cast enough doubt among the rulers to watch their empires crumble from within.",
+      "personality": "Skeptical",
+      "archetype": "Enigma",
+      "stats": {
+        "physical": 5,
+        "mental": 7,
+        "stamina": 5,
+        "charisma": 5,
+        "temper": 4,
+        "luck": 4
+      },
+      "traits": [
+        0.75,
+        0.8,
+        0.7,
+        -0.55,
+        -0.65,
+        0.65,
+        -0.75,
+        -0.6
+      ],
+      "disableShowmances": false,
+      "attractedTo": [
+        "Female"
+      ]
+    },
+    {
+      "file": "Toyo.png",
+      "name": [
+        "Toyo",
+        "",
+        ""
+      ],
+      "gender": "Female",
+      "age": 13,
+      "hometown": "Yamatai, Japan (3rd Century AD)",
+      "occupation": "Spirit Arts Practitioner & Queen's Successor",
+      "quote": "They used to fear me as a cursed child, so I won't waste time begging for approval—I'll channel my spirit arts, read the energy in every room, and guide my allies into the next era.",
+      "personality": "Respectful",
+      "archetype": "Mystic",
+      "stats": {
+        "physical": 3,
+        "mental": 7,
+        "stamina": 4,
+        "charisma": 7,
+        "temper": 3,
+        "luck": 6
+      },
+      "traits": [
+        0.85,
+        0.8,
+        0.9,
+        0.75,
+        -0.55,
+        0.7,
+        -0.65,
+        0.6
+      ],
+      "disableShowmances": false,
+      "attractedTo": [
+        "Female"
+      ]
+    },
+    {
+      "file": "Heruka.png",
+      "name": [
+        "Heruka",
+        "",
+        ""
+      ],
+      "gender": "Female",
+      "age": 14,
+      "hometown": "Tibet (13th Century)",
+      "occupation": "Buddhist Nun & Spiritual Leader",
+      "quote": "Harboring anger in this house only feeds the cycle of conflict—I'll soothe every heated argument, keep the peace among rivals, and gladly take the target on my own back if it saves the people I care about.",
+      "personality": "Calm",
+      "archetype": "Peacemaker",
+      "stats": {
+        "physical": 4,
+        "mental": 7,
+        "stamina": 5,
+        "charisma": 8,
+        "temper": 2,
+        "luck": 4
+      },
+      "traits": [
+        0.85,
+        0.9,
+        0.8,
+        0.75,
+        0.7,
+        -0.55,
+        -0.65,
+        0.6
+      ],
+      "disableShowmances": false,
+      "attractedTo": [
+        "Female"
+      ]
+    },
+    {
+      "file": "Amaryllis.png",
+      "name": [
+        "Amaryllis",
+        "",
+        ""
+      ],
+      "gender": "Female",
+      "age": 16,
+      "hometown": "Pompeii, Roman Empire (1st Century AD)",
+      "occupation": "Noblewoman's Maid & Time Traveler",
+      "quote": "I've already seen how this timeline ends if everyone keeps ignoring the warning signs—so I'll wear a harmless disguise, nudge the right pairs together, and quietly steer the whole house clear of disaster.",
+      "personality": "Deceptive",
+      "archetype": "Spinmaster",
+      "stats": {
+        "physical": 4,
+        "mental": 8,
+        "stamina": 5,
+        "charisma": 7,
+        "temper": 3,
+        "luck": 3
+      },
+      "traits": [
+        0.8,
+        0.75,
+        0.85,
+        -0.65,
+        0.7,
+        -0.55,
+        -0.7,
+        0.6
+      ],
+      "disableShowmances": false,
+      "attractedTo": [
+        "Female",
+        "Male"
+      ]
+    },
+    {
+      "file": "Natsuki Utsuho.png",
+      "name": [
+        "Natsuki",
+        "",
+        "Utsuho"
+      ],
+      "gender": "Female",
+      "age": 14,
+      "hometown": "Sankyō Ward, Kamihama City",
+      "occupation": "Middle School Student & Baseball Team Manager",
+      "quote": "Every winning team needs a cheerleader keeping morale sky-high—I'll rally my alliance through every eviction, boost our momentum in the comps, and cheer us all the way to the championship!",
+      "personality": "Energetic",
+      "archetype": "Sunshine",
+      "stats": {
+        "physical": 5,
+        "mental": 4,
+        "stamina": 6,
+        "charisma": 8,
+        "temper": 3,
+        "luck": 4
+      },
+      "traits": [
+        0.9,
+        0.8,
+        0.85,
+        0.75,
+        0.7,
+        -0.55,
+        0.65,
+        -0.5
+      ],
+      "disableShowmances": false,
+      "attractedTo": [
+        "Female"
+      ]
+    },
+    {
+      "file": "Kanoko Yayoi.png",
+      "name": [
+        "Kanoko",
+        "",
+        "Yayoi"
+      ],
+      "gender": "Female",
+      "age": 16,
+      "hometown": "Kōshō Ward, Kamihama City",
+      "occupation": "High School Freshman & Aspiring Fashion Designer",
+      "quote": "Every winning game needs a signature look! While the rest of the house is dressing up in cheap bluffs, I'll stitch together a couture alliance and strut my avant-garde strategy straight onto the finale runway.",
+      "personality": "Eccentric",
+      "archetype": "Creative",
+      "stats": {
+        "physical": 4,
+        "mental": 5,
+        "stamina": 5,
+        "charisma": 7,
+        "temper": 4,
+        "luck": 5
+      },
+      "traits": [
+        0.85,
+        0.8,
+        0.75,
+        -0.55,
+        0.7,
+        -0.6,
+        0.65,
+        0.55
+      ],
+      "disableShowmances": false,
+      "attractedTo": [
+        "Female"
+      ]
+    },
+    {
+      "file": "Sasara Minagi.png",
+      "name": [
+        "Sasara",
+        "",
+        "Minagi"
+      ],
+      "gender": "Female",
+      "age": 15,
+      "hometown": "Kamihama City",
+      "occupation": "Middle School Student (Kamihama City University Affiliated School)",
+      "quote": "A true knight steps forward to shield the innocent, not to hide behind them—so put the target on my back, throw whatever you've got at me, and watch me rescue my allies every single time!",
+      "personality": "Courageous",
+      "archetype": "Meat Shield",
+      "stats": {
+        "physical": 7,
+        "mental": 4,
+        "stamina": 7,
+        "charisma": 5,
+        "temper": 3,
+        "luck": 4
+      },
+      "traits": [
+        0.85,
+        0.8,
+        0.9,
+        0.75,
+        -0.55,
+        0.7,
+        -0.65,
+        0.6
+      ],
+      "disableShowmances": false,
+      "attractedTo": [
+        "Female"
+      ]
+    },
+    {
+      "file": "Manaka Kurumi.png",
+      "name": [
+        "Manaka",
+        "",
+        "Kurumi"
+      ],
+      "gender": "Female",
+      "age": 14,
+      "hometown": "Hokuyō Ward, Kamihama City",
+      "occupation": "Middle School Student & Chef",
+      "quote": "Everyone in this house is serving up half-baked strategies, so I'm stepping into the kitchen to turn up the heat, whip my alliance into shape, and plate a dish nobody can beat!",
+      "personality": "Arrogant",
+      "archetype": "Workhorse",
+      "stats": {
+        "physical": 5,
+        "mental": 6,
+        "stamina": 6,
+        "charisma": 5,
+        "temper": 4,
+        "luck": 4
+      },
+      "traits": [
+        0.85,
+        0.8,
+        0.75,
+        -0.65,
+        0.7,
+        -0.55,
+        0.65,
+        0.6
+      ],
+      "disableShowmances": false,
+      "attractedTo": [
+        "Female"
+      ]
+    },
+    {
+      "file": "Emiri Kisaki.png",
+      "name": [
+        "Emiri",
+        "",
+        "Kisaki"
+      ],
+      "gender": "Female",
+      "age": 13,
+      "hometown": "Sankyō Ward, Kamihama City",
+      "occupation": "Middle School Student & Advice Counselor",
+      "quote": "Why fight when you can chat it out? I'll set up my counseling corner in the living room, charm everyone into spilling their secrets, and make sure the whole house is my bestie!",
+      "personality": "Outgoing",
+      "archetype": "Social Butterfly",
+      "stats": {
+        "physical": 4,
+        "mental": 5,
+        "stamina": 5,
+        "charisma": 8,
+        "temper": 3,
+        "luck": 5
+      },
+      "traits": [
+        0.85,
+        0.8,
+        0.75,
+        0.7,
+        -0.55,
+        0.65,
+        -0.6,
+        0.55
+      ],
+      "disableShowmances": false,
+      "attractedTo": [
+        "Female"
+      ]
+    },
+    {
+      "file": "Yukika Nanase.png",
+      "name": [
+        "Yukika",
+        "",
+        "Nanase"
+      ],
+      "gender": "Female",
+      "age": 14,
+      "hometown": "Kamihama City",
+      "occupation": "Middle School Student (Sakae General School)",
+      "quote": "Every prophecy needs a little stage direction—I'll read the stars for my alliance, drop cryptic warnings to rattle the competition, and improvise my way to the finale whenever fate goes off-script!",
+      "personality": "Eccentric",
+      "archetype": "Mystic",
+      "stats": {
+        "physical": 4,
+        "mental": 5,
+        "stamina": 5,
+        "charisma": 7,
+        "temper": 3,
+        "luck": 6
+      },
+      "traits": [
+        0.85,
+        0.75,
+        0.8,
+        -0.55,
+        0.65,
+        -0.65,
+        0.6,
+        0.55
+      ],
+      "disableShowmances": false,
+      "attractedTo": [
+        "Female"
+      ]
+    },
+    {
+      "file": "Ria Ami.png",
+      "name": [
+        "Ria",
+        "",
+        "Ami"
+      ],
+      "gender": "Female",
+      "age": 17,
+      "hometown": "Mizuna Ward, Kamihama City",
+      "occupation": "High School Sophomore & Fashion Model",
+      "quote": "Every season needs a gorgeous leading lady, and obviously that's me! Let everyone else scramble in the background while I command the spotlight and pose my way straight to the finale.",
+      "personality": "Dramatic",
+      "archetype": "Beauty Queen",
+      "stats": {
+        "physical": 4,
+        "mental": 5,
+        "stamina": 5,
+        "charisma": 7,
+        "temper": 5,
+        "luck": 4
+      },
+      "traits": [
+        -0.55,
+        0.7,
+        -0.65,
+        0.85,
+        -0.7,
+        0.65,
+        0.6,
+        -0.5
+      ],
+      "disableShowmances": false,
+      "attractedTo": [
+        "Female"
+      ]
+    },
+    {
+      "file": "Kokoro Awane.png",
+      "name": [
+        "Kokoro",
+        "",
+        "Awane"
+      ],
+      "gender": "Female",
+      "age": 14,
+      "hometown": "Minagi Ward, Kamihama City",
+      "occupation": "Middle School Student (Minagi Freedom School)",
+      "quote": "Everyone is busy building alliances out of lies, so I'm going to hold the line with honest teamwork—shielding my partners from every blindside until we make it to the end together.",
+      "personality": "Reliable",
+      "archetype": "Tank",
+      "stats": {
+        "physical": 7,
+        "mental": 4,
+        "stamina": 7,
+        "charisma": 5,
+        "temper": 3,
+        "luck": 4
+      },
+      "traits": [
+        0.85,
+        0.8,
+        0.9,
+        0.75,
+        -0.55,
+        0.7,
+        -0.65,
+        0.6
+      ],
+      "disableShowmances": false,
+      "attractedTo": [
+        "Female"
+      ]
+    },
+    {
+      "file": "Himika Mao.png",
+      "name": [
+        "Himika",
+        "",
+        "Mao"
+      ],
+      "gender": "Female",
+      "age": 13,
+      "hometown": "Daitō Ward, Kamihama City",
+      "occupation": "Middle School Student & Part-Time Worker",
+      "quote": "I'm managing an eight-person household on a shoestring budget, so keeping track of votes and bargains in this house is a piece of cake—touch my alliance and you're paying full price!",
+      "personality": "Reliable",
+      "archetype": "Workhorse",
+      "stats": {
+        "physical": 6,
+        "mental": 5,
+        "stamina": 7,
+        "charisma": 6,
+        "temper": 3,
+        "luck": 3
+      },
+      "traits": [
+        0.85,
+        0.9,
+        0.8,
+        0.75,
+        0.7,
+        -0.55,
+        0.65,
+        -0.5
+      ],
+      "disableShowmances": false,
+      "attractedTo": [
+        "Female"
+      ]
+    },
+    {
+      "file": "Ayaka Mariko.png",
+      "name": [
+        "Ayaka",
+        "",
+        "Mariko"
+      ],
+      "gender": "Female",
+      "age": 16,
+      "hometown": "Daitō Ward, Kamihama City",
+      "occupation": "High School Freshman & Aspiring Comedian",
+      "quote": "A tough crowd doesn't scare me—I'll bomb ten jokes in a row if the eleventh one gets the whole house laughing, lowering their guard, and handing me the winning punchline!",
+      "personality": "Goofy",
+      "archetype": "Jester",
+      "stats": {
+        "physical": 6,
+        "mental": 4,
+        "stamina": 6,
+        "charisma": 6,
+        "temper": 3,
+        "luck": 5
+      },
+      "traits": [
+        0.85,
+        0.75,
+        0.8,
+        0.7,
+        -0.55,
+        0.65,
+        -0.6,
+        0.55
+      ],
+      "disableShowmances": false,
+      "attractedTo": [
+        "Female"
+      ]
+    },
+    {
+      "file": "Asuka Tatsuki.png",
+      "name": [
+        "Asuka",
+        "",
+        "Tatsuki"
+      ],
+      "gender": "Female",
+      "age": 16,
+      "hometown": "Mizuna Ward, Kamihama City",
+      "occupation": "High School Freshman & Naginata Assistant Instructor",
+      "quote": "By the honor of the Ryushin-style dojo, I will uphold discipline in this house, shield my allies with unyielding resolve—and if I blunder a single vote, I'll take full responsibility on the spot!",
+      "personality": "Absentminded",
+      "archetype": "Workhorse",
+      "stats": {
+        "physical": 7,
+        "mental": 4,
+        "stamina": 6,
+        "charisma": 5,
+        "temper": 4,
+        "luck": 4
+      },
+      "traits": [
+        0.85,
+        0.9,
+        0.8,
+        0.75,
+        -0.55,
+        0.7,
+        -0.65,
+        0.6
+      ],
+      "disableShowmances": false,
+      "attractedTo": [
+        "Female"
+      ]
     }
   ]
 }
