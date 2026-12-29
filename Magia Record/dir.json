@@ -3207,6 +3207,901 @@
       "attractedTo": [
         "Female"
       ]
+    },
+    {
+      "file": "Tsumugi Wakana.png",
+      "name": [
+        "Tsumugi",
+        "",
+        "Wakana"
+      ],
+      "gender": "Female",
+      "age": 14,
+      "hometown": "Mizuna Ward, Kamihama City",
+      "occupation": "Middle School Student & Food Blogger",
+      "quote": "Wait, hold on—before we decide who goes on the block, has anyone actually tried the pantry snacks? Because good food brings people together, and I'm only here to make sure Manaka's cooking gets the praise it deserves!",
+      "personality": "Friendly",
+      "archetype": "Devotee",
+      "stats": {
+        "physical": 4,
+        "mental": 5,
+        "stamina": 7,
+        "charisma": 6,
+        "temper": 3,
+        "luck": 5
+      },
+      "traits": [
+        0.9,
+        0.85,
+        0.8,
+        0.8,
+        0.6,
+        -0.75,
+        0.85,
+        -0.25
+      ],
+      "disableShowmances": false,
+      "attractedTo": [
+        "Female"
+      ]
+    },
+    {
+      "file": "Aimi Eri.png",
+      "name": [
+        "Aimi",
+        "",
+        "Eri"
+      ],
+      "gender": "Female",
+      "age": 16,
+      "hometown": "Chuo Ward, Kamihama City",
+      "occupation": "High School Freshman",
+      "quote": "Alright, quick draw—who's targeting whom?! Wait, before anyone casts a vote, does anyone else feel like this house is basically one giant romantic comedy waiting to happen?!",
+      "personality": "Impulsive",
+      "archetype": "Romantic",
+      "stats": {
+        "physical": 6,
+        "mental": 4,
+        "stamina": 5,
+        "charisma": 7,
+        "temper": 5,
+        "luck": 3
+      },
+      "traits": [
+        0.85,
+        0.75,
+        0.8,
+        0.7,
+        -0.45,
+        -0.3,
+        0.75,
+        0.65
+      ],
+      "disableShowmances": false,
+      "attractedTo": [
+        "Male"
+      ]
+    },
+    {
+      "file": "Mitsuru Inami.png",
+      "name": [
+        "Mitsuru",
+        "",
+        "Inami"
+      ],
+      "gender": "Female",
+      "age": 16,
+      "hometown": "Futatsugi City",
+      "occupation": "Housekeeper & Babysitter",
+      "quote": "I just want a normal, quiet house—so please stop staring and let me sweep up the drama!",
+      "personality": "Neurotic",
+      "archetype": "Homemaker",
+      "stats": {
+        "physical": 4,
+        "mental": 5,
+        "stamina": 7,
+        "charisma": 5,
+        "temper": 3,
+        "luck": 6
+      },
+      "traits": [
+        0.75,
+        0.85,
+        0.7,
+        0.9,
+        0.45,
+        -0.8,
+        0.65,
+        -0.5
+      ],
+      "disableShowmances": false,
+      "attractedTo": [
+        "Female"
+      ]
+    },
+    {
+      "file": "Sayuki Fumino.png",
+      "name": [
+        "Sayuki",
+        "",
+        "Fumino"
+      ],
+      "gender": "Female",
+      "age": 18,
+      "hometown": "Mizuna Ward, Kamihama City",
+      "occupation": "High School Senior & Local Idol",
+      "quote": "Time to slice away this house's drama—just don't make me memorize a speech!",
+      "personality": "Optimistic",
+      "archetype": "Idol",
+      "stats": {
+        "physical": 4,
+        "mental": 3,
+        "stamina": 6,
+        "charisma": 7,
+        "temper": 4,
+        "luck": 6
+      },
+      "traits": [
+        0.85,
+        0.8,
+        0.9,
+        0.75,
+        0.55,
+        -0.5,
+        0.8,
+        0.45
+      ],
+      "disableShowmances": false,
+      "attractedTo": [
+        "Female"
+      ]
+    },
+    {
+      "file": "Mayu Kozue.png",
+      "name": [
+        "Mayu",
+        "",
+        "Kozue"
+      ],
+      "gender": "Female",
+      "age": 16,
+      "hometown": "Mizuna Ward, Kamihama City",
+      "occupation": "High School Freshman & Gallery Curator Assistant",
+      "quote": "Everyone in this house is like a priceless work of art—and I won't let anyone ruin the collection!",
+      "personality": "Respectful",
+      "archetype": "Sweetheart",
+      "stats": {
+        "physical": 4,
+        "mental": 6,
+        "stamina": 5,
+        "charisma": 7,
+        "temper": 3,
+        "luck": 5
+      },
+      "traits": [
+        0.9,
+        0.85,
+        0.85,
+        0.8,
+        0.65,
+        -0.7,
+        0.8,
+        0.4
+      ],
+      "disableShowmances": false,
+      "attractedTo": [
+        "Female"
+      ]
+    },
+    {
+      "file": "Masara Kagami.png",
+      "name": [
+        "Masara",
+        "",
+        "Kagami"
+      ],
+      "gender": "Female",
+      "age": 16,
+      "hometown": "Chuo Ward, Kamihama City",
+      "occupation": "High School Freshman & Part-Time Worker",
+      "quote": "I don't really care about the prize—I'm just here to see what moves me, and protect Kokoro.",
+      "personality": "Deadpan",
+      "archetype": "Lone Wolf",
+      "stats": {
+        "physical": 7,
+        "mental": 6,
+        "stamina": 5,
+        "charisma": 4,
+        "temper": 3,
+        "luck": 5
+      },
+      "traits": [
+        -0.35,
+        0.8,
+        0.85,
+        0.3,
+        0.9,
+        -0.4,
+        -0.25,
+        -0.85
+      ],
+      "disableShowmances": false,
+      "attractedTo": [
+        "Female"
+      ]
+    },
+    {
+      "file": "Maria Yuki.png",
+      "name": [
+        "Maria",
+        "",
+        "Yuki"
+      ],
+      "gender": "Female",
+      "age": 16,
+      "hometown": "Minagi Ward, Kamihama City",
+      "occupation": "High School Student",
+      "quote": "Everyone in this house works so hard—if you behave, I'll gladly spoil you with praise!",
+      "personality": "Friendly",
+      "archetype": "Den Mother",
+      "stats": {
+        "physical": 3,
+        "mental": 5,
+        "stamina": 7,
+        "charisma": 7,
+        "temper": 3,
+        "luck": 5
+      },
+      "traits": [
+        0.95,
+        0.85,
+        0.8,
+        0.85,
+        0.75,
+        -0.65,
+        0.8,
+        0.25
+      ],
+      "disableShowmances": false,
+      "attractedTo": [
+        "Female"
+      ]
+    },
+    {
+      "file": "Riko Chiaki.png",
+      "name": [
+        "Riko",
+        "",
+        "Chiaki"
+      ],
+      "gender": "Female",
+      "age": 11,
+      "hometown": "Daito Ward, Kamihama City",
+      "occupation": "Elementary School Student & Bento Shop Helper",
+      "quote": "I'll help keep everyone's spirits up—just please don't make me do any scary night shifts!",
+      "personality": "Cooperative",
+      "archetype": "Sweetheart",
+      "stats": {
+        "physical": 3,
+        "mental": 5,
+        "stamina": 6,
+        "charisma": 7,
+        "temper": 3,
+        "luck": 6
+      },
+      "traits": [
+        0.9,
+        0.85,
+        0.85,
+        0.9,
+        0.55,
+        -0.8,
+        0.85,
+        -0.3
+      ],
+      "disableShowmances": true,
+      "attractedTo": []
+    },
+    {
+      "file": "Moka Megumi.png",
+      "name": [
+        "Moka",
+        "",
+        "Megumi"
+      ],
+      "gender": "Female",
+      "age": 16,
+      "hometown": "Sakae Ward, Kamihama City",
+      "occupation": "High School Student & Sweets Enthusiast",
+      "quote": "Everyone is trying so hard—let's take a breather and share some limited-edition sweets!",
+      "personality": "Innocent",
+      "archetype": "Klutz",
+      "stats": {
+        "physical": 4,
+        "mental": 3,
+        "stamina": 6,
+        "charisma": 7,
+        "temper": 3,
+        "luck": 7
+      },
+      "traits": [
+        0.9,
+        0.8,
+        0.85,
+        0.85,
+        0.55,
+        -0.65,
+        0.9,
+        0.35
+      ],
+      "disableShowmances": false,
+      "attractedTo": [
+        "Female"
+      ]
+    },
+    {
+      "file": "Temari Kira.png",
+      "name": [
+        "Temari",
+        "",
+        "Kira"
+      ],
+      "gender": "Female",
+      "age": 17,
+      "hometown": "Outskirts of Kamihama City",
+      "occupation": "High School Junior & Historical Research Club Member",
+      "quote": "Every houseguest is an unwritten story—let's see whose words actually reach the heart.",
+      "personality": "Absentminded",
+      "archetype": "Bookworm",
+      "stats": {
+        "physical": 4,
+        "mental": 8,
+        "stamina": 5,
+        "charisma": 4,
+        "temper": 3,
+        "luck": 6
+      },
+      "traits": [
+        0.45,
+        0.85,
+        0.9,
+        0.6,
+        0.85,
+        -0.55,
+        0.5,
+        -0.65
+      ],
+      "disableShowmances": false,
+      "attractedTo": [
+        "Female"
+      ]
+    },
+    {
+      "file": "Seira Mihono.png",
+      "name": [
+        "Seira",
+        "",
+        "Mihono"
+      ],
+      "gender": "Female",
+      "age": 16,
+      "hometown": "Outskirts of Kamihama City",
+      "occupation": "High School Freshman & Aspiring Film Director",
+      "quote": "Lights, camera, eviction—nobody cuts my masterpiece short before the final act!",
+      "personality": "Ambitious",
+      "archetype": "Showman",
+      "stats": {
+        "physical": 4,
+        "mental": 5,
+        "stamina": 5,
+        "charisma": 7,
+        "temper": 5,
+        "luck": 4
+      },
+      "traits": [
+        0.6,
+        0.75,
+        0.7,
+        0.55,
+        -0.4,
+        0.5,
+        0.45,
+        0.85
+      ],
+      "disableShowmances": false,
+      "attractedTo": [
+        "Female"
+      ]
+    },
+    {
+      "file": "Mikura Komachi.png",
+      "name": [
+        "Mikura",
+        "",
+        "Komachi"
+      ],
+      "gender": "Female",
+      "age": 17,
+      "hometown": "Outskirts of Kamihama City",
+      "occupation": "High School Junior & Historical Research Club President",
+      "quote": "Just like history, this house has hidden motives—and I'm here to uncover every secret!",
+      "personality": "Witty",
+      "archetype": "Analyst",
+      "stats": {
+        "physical": 4,
+        "mental": 8,
+        "stamina": 5,
+        "charisma": 6,
+        "temper": 3,
+        "luck": 4
+      },
+      "traits": [
+        0.75,
+        0.85,
+        0.7,
+        0.75,
+        0.6,
+        -0.45,
+        0.6,
+        0.35
+      ],
+      "disableShowmances": false,
+      "attractedTo": [
+        "Female"
+      ]
+    },
+    {
+      "file": "Rion Yuzuki.png",
+      "name": [
+        "Rion",
+        "",
+        "Yuzuki"
+      ],
+      "gender": "Female",
+      "age": 16,
+      "hometown": "Kamihama City",
+      "occupation": "High School Freshman & Student Council Member",
+      "quote": "A reliable houseguest sticks to the plan—unless things get chaotic, then I'll handle it myself.",
+      "personality": "Reliable",
+      "archetype": "Loyal Ally",
+      "stats": {
+        "physical": 5,
+        "mental": 6,
+        "stamina": 6,
+        "charisma": 5,
+        "temper": 4,
+        "luck": 4
+      },
+      "traits": [
+        0.75,
+        0.9,
+        0.75,
+        0.8,
+        0.55,
+        -0.5,
+        0.7,
+        0.35
+      ],
+      "disableShowmances": false,
+      "attractedTo": [
+        "Female"
+      ],
+      "secretTwin": {
+        "isTwin": true,
+        "isPrimaryTwin": false,
+        "twinPartner": 98,
+        "twinEntryEpisode": 5
+      }
+    },
+    {
+      "file": "Hotori Yuzuki.png",
+      "name": [
+        "Hotori",
+        "",
+        "Yuzuki"
+      ],
+      "gender": "Female",
+      "age": 16,
+      "hometown": "Kamihama City",
+      "occupation": "High School Freshman & Student Council Member",
+      "quote": "I'll smile and keep the peace—right up until someone crosses my sister.",
+      "personality": "Friendly",
+      "archetype": "Peacemaker",
+      "stats": {
+        "physical": 6,
+        "mental": 5,
+        "stamina": 5,
+        "charisma": 7,
+        "temper": 3,
+        "luck": 4
+      },
+      "traits": [
+        0.85,
+        0.9,
+        0.75,
+        0.8,
+        0.6,
+        -0.55,
+        0.75,
+        0.3
+      ],
+      "disableShowmances": false,
+      "attractedTo": [
+        "Female"
+      ],
+      "secretTwin": {
+        "isTwin": false,
+        "isPrimaryTwin": true,
+        "twinPartner": 97,
+        "twinEntryEpisode": 5
+      }
+    },
+    {
+      "file": "Jun Kazari.png",
+      "name": [
+        "Jun",
+        "",
+        "Kazari"
+      ],
+      "gender": "Female",
+      "age": 16,
+      "hometown": "Daito Ward, Kamihama City",
+      "occupation": "High School Freshman & Aspiring Fashion Model",
+      "quote": "Every queen needs a rival to shine brighter—just wait till I own this runway!",
+      "personality": "Competitive",
+      "archetype": "Beauty Queen",
+      "stats": {
+        "physical": 5,
+        "mental": 5,
+        "stamina": 5,
+        "charisma": 7,
+        "temper": 5,
+        "luck": 3
+      },
+      "traits": [
+        0.55,
+        0.7,
+        0.75,
+        0.5,
+        -0.35,
+        0.65,
+        0.45,
+        0.8
+      ],
+      "disableShowmances": false,
+      "attractedTo": [
+        "Female"
+      ]
+    },
+    {
+      "file": "Yuuna Kaharu.png",
+      "name": [
+        "Yuuna",
+        "",
+        "Kaharu"
+      ],
+      "gender": "Female",
+      "age": 16,
+      "hometown": "Daito Ward, Kamihama City",
+      "occupation": "High School Freshman",
+      "quote": "Once I set my sights on the crown, nothing in this house can shake me!",
+      "personality": "Stubborn",
+      "archetype": "Firecracker",
+      "stats": {
+        "physical": 7,
+        "mental": 4,
+        "stamina": 5,
+        "charisma": 5,
+        "temper": 6,
+        "luck": 3
+      },
+      "traits": [
+        0.45,
+        0.75,
+        0.85,
+        0.45,
+        -0.65,
+        0.45,
+        0.5,
+        0.75
+      ],
+      "disableShowmances": false,
+      "attractedTo": [
+        "Female"
+      ]
+    },
+    {
+      "file": "Hotaru Yura.png",
+      "name": [
+        "Hotaru",
+        "",
+        "Yura"
+      ],
+      "gender": "Female",
+      "age": 17,
+      "hometown": "Sakae Ward, Kamihama City",
+      "occupation": "High School Student",
+      "quote": "Wake me up when the nomination ceremony is over... actually, just let me sleep through eviction too.",
+      "personality": "Passive",
+      "archetype": "Burnout",
+      "stats": {
+        "physical": 3,
+        "mental": 4,
+        "stamina": 7,
+        "charisma": 5,
+        "temper": 2,
+        "luck": 9
+      },
+      "traits": [
+        0.75,
+        0.7,
+        0.85,
+        0.55,
+        0.95,
+        -0.8,
+        0.75,
+        -0.95
+      ],
+      "disableShowmances": false,
+      "attractedTo": [
+        "Female"
+      ]
+    },
+    {
+      "file": "Rui Mizuki.png",
+      "name": [
+        "Rui",
+        "",
+        "Mizuki"
+      ],
+      "gender": "Female",
+      "age": 16,
+      "hometown": "Kosho Ward, Kamihama City",
+      "occupation": "High School Freshman & Self-Proclaimed Dark Hero",
+      "quote": "My cursed eye foresees the fate of this house—now tremble before the Dark King!",
+      "personality": "Delusional",
+      "archetype": "Wannabe Villain",
+      "stats": {
+        "physical": 7,
+        "mental": 4,
+        "stamina": 4,
+        "charisma": 5,
+        "temper": 6,
+        "luck": 4
+      },
+      "traits": [
+        0.55,
+        0.75,
+        -0.5,
+        0.6,
+        -0.55,
+        0.45,
+        0.5,
+        0.9
+      ],
+      "disableShowmances": false,
+      "attractedTo": [
+        "Female"
+      ]
+    },
+    {
+      "file": "Sae Kirino.png",
+      "name": [
+        "Sae",
+        "",
+        "Kirino"
+      ],
+      "gender": "Female",
+      "age": 16,
+      "hometown": "Daito Ward, Kamihama City",
+      "occupation": "High School Freshman & Aspiring Track Athlete",
+      "quote": "Everyone in this house deserves a fair shot—and I'm sprinting straight to the finish to protect it!",
+      "personality": "Courageous",
+      "archetype": "Athlete",
+      "stats": {
+        "physical": 7,
+        "mental": 4,
+        "stamina": 7,
+        "charisma": 6,
+        "temper": 3,
+        "luck": 3
+      },
+      "traits": [
+        0.85,
+        0.9,
+        0.9,
+        0.8,
+        0.55,
+        -0.65,
+        0.8,
+        0.45
+      ],
+      "disableShowmances": false,
+      "attractedTo": [
+        "Female"
+      ]
+    },
+    {
+      "file": "Ashley Taylor.png",
+      "name": [
+        "Ashley",
+        "",
+        "Taylor"
+      ],
+      "gender": "Female",
+      "age": 15,
+      "hometown": "California, USA (Transfer Student in Kamihama City)",
+      "occupation": "Middle School Student & Aspiring Kawaii Fashion Designer",
+      "quote": "OMG, this house is totally kawaii—just don't test my bear-claw grip when nominations drop!",
+      "personality": "Outgoing",
+      "archetype": "Social Butterfly",
+      "stats": {
+        "physical": 7,
+        "mental": 4,
+        "stamina": 5,
+        "charisma": 7,
+        "temper": 3,
+        "luck": 4
+      },
+      "traits": [
+        0.9,
+        0.85,
+        0.85,
+        0.8,
+        0.55,
+        -0.4,
+        0.85,
+        0.6
+      ],
+      "disableShowmances": false,
+      "attractedTo": [
+        "Female"
+      ]
+    },
+    {
+      "file": "Yusa Yumeno.png",
+      "name": [
+        "Yusa",
+        "",
+        "Yumeno"
+      ],
+      "alias": "Yu",
+      "gender": "Female",
+      "age": 18,
+      "hometown": "Unknown",
+      "occupation": "Unemployed / \"Bad Guy\" Eliminator",
+      "quote": "Tell me your name! Are you on my list? If you're a bad guy, I'll erase you right away—hehehe!",
+      "personality": "Unpredictable",
+      "archetype": "Enigma",
+      "stats": {
+        "physical": 8,
+        "mental": 2,
+        "stamina": 7,
+        "charisma": 4,
+        "temper": 4,
+        "luck": 5
+      },
+      "traits": [
+        0.2,
+        0.85,
+        -0.35,
+        0.45,
+        0.9,
+        -0.8,
+        0.65,
+        0.55
+      ],
+      "disableShowmances": true,
+      "attractedTo": []
+    },
+    {
+      "file": "Kush Irina.png",
+      "name": [
+        "Kush",
+        "",
+        "Irina"
+      ],
+      "gender": "Female",
+      "age": 15,
+      "hometown": "Hokuyo Ward, Kamihama City",
+      "occupation": "Middle School Student (St. Lilliana Academy)",
+      "quote": "Wake me up when the sun goes down—that's when the real judgment begins.",
+      "personality": "Stoic",
+      "archetype": "Enigma",
+      "stats": {
+        "physical": 7,
+        "mental": 6,
+        "stamina": 4,
+        "charisma": 5,
+        "temper": 3,
+        "luck": 5
+      },
+      "traits": [
+        0.45,
+        0.8,
+        0.85,
+        0.55,
+        0.85,
+        -0.55,
+        0.5,
+        -0.4
+      ],
+      "disableShowmances": false,
+      "attractedTo": [
+        "Female"
+      ]
+    },
+    {
+      "file": "Akari Mai.png",
+      "name": [
+        "Akari",
+        "",
+        "Mai"
+      ],
+      "gender": "Female",
+      "age": 11,
+      "hometown": "Kamihama City",
+      "occupation": "Elementary School Student",
+      "quote": "I'm a fully grown sixteen-year-old strategist—so stop treating me like a kid or I'll send you packing!",
+      "personality": "Stubborn",
+      "archetype": "Wannabe Villain",
+      "stats": {
+        "physical": 6,
+        "mental": 5,
+        "stamina": 5,
+        "charisma": 5,
+        "temper": 6,
+        "luck": 3
+      },
+      "traits": [
+        0.65,
+        0.8,
+        -0.3,
+        0.55,
+        -0.5,
+        0.45,
+        0.6,
+        0.75
+      ],
+      "disableShowmances": true,
+      "attractedTo": []
+    },
+    {
+      "file": "Shiyui Shikiri.png",
+      "name": [
+        "Shiyui",
+        "",
+        "Shikiri"
+      ],
+      "gender": "Female",
+      "age": 15,
+      "hometown": "Unknown",
+      "occupation": "Student & Dream-Diary Keeper",
+      "quote": "I don't really want to connect with anyone here—I just want to know your dreams before the nightmare ends.",
+      "personality": "Gloomy",
+      "archetype": "Mystic",
+      "stats": {
+        "physical": 4,
+        "mental": 7,
+        "stamina": 5,
+        "charisma": 4,
+        "temper": 4,
+        "luck": 6
+      },
+      "traits": [
+        -0.25,
+        0.8,
+        0.45,
+        0.35,
+        0.65,
+        -0.55,
+        -0.45,
+        0.55
+      ],
+      "disableShowmances": false,
+      "attractedTo": [
+        "Female"
+      ]
     }
   ]
 }
