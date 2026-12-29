@@ -1685,6 +1685,415 @@
       "attractedTo": [
         "Female"
       ]
+    },
+    {
+      "file": "Alexandra Kurusu.png",
+      "name": [
+        "Alexandra",
+        "",
+        "Kurusu"
+      ],
+      "alias": "Sasha",
+      "gender": "Female",
+      "age": 17,
+      "hometown": "Yukuni City",
+      "occupation": "High School Student & Choir Member",
+      "quote": "A sweet melody can soothe even the most suspicious houseguests—I'll harmonize with whoever holds power right now, then quietly change the key the moment I find a better alliance.",
+      "personality": "Playful",
+      "archetype": "Social Butterfly",
+      "stats": {
+        "physical": 4,
+        "mental": 6,
+        "stamina": 5,
+        "charisma": 7,
+        "temper": 3,
+        "luck": 5
+      },
+      "traits": [
+        0.75,
+        0.65,
+        -0.55,
+        0.8,
+        0.6,
+        -0.45,
+        0.55,
+        0.4
+      ],
+      "disableShowmances": false,
+      "attractedTo": [
+        "Female"
+      ]
+    },
+    {
+      "file": "Urara Yume.png",
+      "name": [
+        "Urara",
+        "",
+        "Yume"
+      ],
+      "gender": "Female",
+      "age": 13,
+      "hometown": "Yukuni City",
+      "occupation": "Middle School Student & Street Performer",
+      "quote": "Every good street act needs misdirection—while the house is watching me juggle, I'll quietly pull the strings behind the curtain until nobody sees my next trick coming.",
+      "personality": "Optimistic",
+      "archetype": "Showman",
+      "stats": {
+        "physical": 5,
+        "mental": 5,
+        "stamina": 5,
+        "charisma": 7,
+        "temper": 3,
+        "luck": 5
+      },
+      "traits": [
+        0.85,
+        0.75,
+        0.8,
+        0.65,
+        -0.45,
+        0.6,
+        -0.55,
+        0.5
+      ],
+      "disableShowmances": false,
+      "attractedTo": [
+        "Female"
+      ]
+    },
+    {
+      "file": "Miyuri Yukari.png",
+      "name": [
+        "Miyuri",
+        "",
+        "Yukari"
+      ],
+      "gender": "Female",
+      "age": 14,
+      "hometown": "Takarazaki City",
+      "occupation": "Middle School Student & Otaku",
+      "quote": "I'm skating into this house at full speed—if anyone thinks they can push me around, they're about to find out just how fast their game gets cut short.",
+      "personality": "Impulsive",
+      "archetype": "Wild Card",
+      "stats": {
+        "physical": 7,
+        "mental": 3,
+        "stamina": 6,
+        "charisma": 4,
+        "temper": 6,
+        "luck": 4
+      },
+      "traits": [
+        -0.55,
+        -0.75,
+        0.85,
+        -0.45,
+        -0.65,
+        0.75,
+        -0.6,
+        0.55
+      ],
+      "disableShowmances": false,
+      "attractedTo": [
+        "Female"
+      ]
+    },
+    {
+      "file": "Mitsune Miwa.png",
+      "name": [
+        "Mitsune",
+        "",
+        "Miwa"
+      ],
+      "gender": "Female",
+      "age": 15,
+      "hometown": "Kamihama City",
+      "occupation": "Middle School Student (Homeschooled / Shut-in)",
+      "quote": "IRL I barely leave my room, so I'm logging into this house as my bright online hero persona—and hacking every alliance's perception before they realize I'm pulling the wires!",
+      "personality": "Awkward",
+      "archetype": "Tech Guru",
+      "stats": {
+        "physical": 3,
+        "mental": 7,
+        "stamina": 4,
+        "charisma": 6,
+        "temper": 4,
+        "luck": 6
+      },
+      "traits": [
+        0.7,
+        -0.5,
+        0.75,
+        -0.65,
+        0.8,
+        -0.7,
+        0.6,
+        0.55
+      ],
+      "disableShowmances": false,
+      "attractedTo": [
+        "Female"
+      ]
+    },
+    {
+      "file": "Lavi Himuro.png",
+      "name": [
+        "Lavi",
+        "",
+        "Himuro"
+      ],
+      "gender": "Female",
+      "age": 16,
+      "hometown": "Yukuni City",
+      "occupation": "High School Student & Maid",
+      "quote": "Emotion only clouds a rational analysis of the board. I'll serve quietly in the background, calculate the most efficient path to zero, and make sure everyone's suffering ends quickly.",
+      "personality": "Deadpan",
+      "archetype": "Analyst",
+      "stats": {
+        "physical": 5,
+        "mental": 8,
+        "stamina": 5,
+        "charisma": 5,
+        "temper": 2,
+        "luck": 5
+      },
+      "traits": [
+        0.65,
+        0.9,
+        0.75,
+        0.6,
+        0.85,
+        -0.55,
+        -0.8,
+        -0.6
+      ],
+      "disableShowmances": false,
+      "attractedTo": [
+        "Female"
+      ]
+    },
+    {
+      "file": "Shigure Miyabi.png",
+      "name": [
+        "Shigure",
+        "",
+        "Miyabi"
+      ],
+      "gender": "Female",
+      "age": 14,
+      "hometown": "Kamihama City",
+      "occupation": "Middle School Student (Kōshō School)",
+      "quote": "Don't bother trying to small-talk me into your alliance—I'll stay behind my digital firewall, watch everyone expose their own weaknesses, and only speak up when it's time to eliminate a threat.",
+      "personality": "Skeptical",
+      "archetype": "Lone Wolf",
+      "stats": {
+        "physical": 4,
+        "mental": 7,
+        "stamina": 5,
+        "charisma": 3,
+        "temper": 6,
+        "luck": 5
+      },
+      "traits": [
+        -0.65,
+        -0.75,
+        0.7,
+        -0.55,
+        0.6,
+        -0.8,
+        0.65,
+        -0.5
+      ],
+      "disableShowmances": false,
+      "attractedTo": [
+        "Female"
+      ]
+    },
+    {
+      "file": "Hagumu Azumi.png",
+      "name": [
+        "Hagumu",
+        "",
+        "Azumi"
+      ],
+      "gender": "Female",
+      "age": 16,
+      "hometown": "Daito Ward, Kamihama City",
+      "occupation": "High School Student (Daitō School)",
+      "quote": "I get flustered easily if everyone talks at once, so I'm taking this game one stitch at a time—staying loyal to my friends, sewing up tight alliances, and proving I'm stronger than I look!",
+      "personality": "Neurotic",
+      "archetype": "Follower",
+      "stats": {
+        "physical": 6,
+        "mental": 3,
+        "stamina": 6,
+        "charisma": 5,
+        "temper": 5,
+        "luck": 5
+      },
+      "traits": [
+        0.75,
+        0.7,
+        0.85,
+        0.6,
+        -0.65,
+        -0.5,
+        -0.55,
+        0.55
+      ],
+      "disableShowmances": false,
+      "attractedTo": [
+        "Female"
+      ]
+    },
+    {
+      "file": "San Kagura.png",
+      "name": [
+        "San",
+        "",
+        "Kagura"
+      ],
+      "gender": "Female",
+      "age": 17,
+      "hometown": "Takarazaki City",
+      "occupation": "High School Student & Youth Association Volunteer",
+      "quote": "Behind closed doors, I'll drill my alliance like a boot camp until nobody cracks under pressure—and to the rest of the house, I'm just the sweet older sister nobody suspects.",
+      "personality": "Strategic",
+      "archetype": "Iron Matron",
+      "stats": {
+        "physical": 7,
+        "mental": 6,
+        "stamina": 7,
+        "charisma": 4,
+        "temper": 3,
+        "luck": 3
+      },
+      "traits": [
+        -0.55,
+        0.85,
+        0.8,
+        0.65,
+        0.7,
+        -0.6,
+        -0.75,
+        -0.5
+      ],
+      "disableShowmances": false,
+      "attractedTo": [
+        "Female"
+      ]
+    },
+    {
+      "file": "Ryoko Natsu.png",
+      "name": [
+        "Ryoko",
+        "",
+        "Natsu"
+      ],
+      "gender": "Female",
+      "age": 16,
+      "hometown": "Tokime Village, Kirimine County",
+      "occupation": "High School Student (Minagi Freedom School)",
+      "quote": "I don't do backroom whispers or fake smiles—I'm staring this house dead in the eye, calling out every snake to their face, and charging straight through anyone blocking my path.",
+      "personality": "Courageous",
+      "archetype": "Renegade",
+      "stats": {
+        "physical": 6,
+        "mental": 4,
+        "stamina": 7,
+        "charisma": 5,
+        "temper": 5,
+        "luck": 3
+      },
+      "traits": [
+        0.85,
+        0.8,
+        0.9,
+        0.7,
+        -0.75,
+        -0.6,
+        0.65,
+        -0.55
+      ],
+      "disableShowmances": false,
+      "attractedTo": [
+        "Female"
+      ]
+    },
+    {
+      "file": "Himena Aika.png",
+      "name": [
+        "Himena",
+        "",
+        "Aika"
+      ],
+      "gender": "Female",
+      "age": 14,
+      "hometown": "Shinsei Ward, Kamihama City",
+      "occupation": "Middle School Student (Kamihama Future Academy)",
+      "quote": "Good vibes only, no negativity allowed! This cutie is taking Neo-Magius all the way to the finale—and with Hiko-kun whispering the real plays in my ear, nobody's outsmarting our duo.",
+      "personality": "Charismatic",
+      "archetype": "Clique Leader",
+      "stats": {
+        "physical": 4,
+        "mental": 7,
+        "stamina": 5,
+        "charisma": 8,
+        "temper": 3,
+        "luck": 3
+      },
+      "traits": [
+        0.85,
+        -0.55,
+        0.8,
+        0.75,
+        -0.75,
+        0.7,
+        -0.65,
+        -0.5
+      ],
+      "disableShowmances": false,
+      "attractedTo": [
+        "Female",
+        "Male"
+      ]
+    },
+    {
+      "file": "Chika Aoba.png",
+      "name": [
+        "Chika",
+        "",
+        "Aoba"
+      ],
+      "gender": "Female",
+      "age": 14,
+      "hometown": "Hokuyo Ward, Kamihama City",
+      "occupation": "Middle School Student & Nature Guide",
+      "quote": "You learn a lot watching animals in the wild—especially how to spot predators hiding in the brush. I'll blend into the background, guide my allies through the rough terrain, and stay out of traps.",
+      "personality": "Calm",
+      "archetype": "Wanderer",
+      "stats": {
+        "physical": 6,
+        "mental": 5,
+        "stamina": 7,
+        "charisma": 4,
+        "temper": 3,
+        "luck": 5
+      },
+      "traits": [
+        0.75,
+        0.85,
+        0.7,
+        -0.55,
+        0.65,
+        -0.45,
+        0.6,
+        0.5
+      ],
+      "disableShowmances": false,
+      "attractedTo": [
+        "Female"
+      ]
     }
   ]
 }
