@@ -3689,7 +3689,7 @@
       "secretTwin": {
         "isTwin": true,
         "isPrimaryTwin": false,
-        "twinPartner": 99,
+        "twinPartner": 100,
         "twinEntryEpisode": 5
       }
     },
@@ -3732,7 +3732,7 @@
       "secretTwin": {
         "isTwin": false,
         "isPrimaryTwin": true,
-        "twinPartner": 97,
+        "twinPartner": 99,
         "twinEntryEpisode": 5
       }
     },
