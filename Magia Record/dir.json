@@ -1278,6 +1278,413 @@
       "attractedTo": [
         "Female"
       ]
+    },
+    {
+      "file": "Kanagi Izumi.png",
+      "name": [
+        "Kanagi",
+        "",
+        "Izumi"
+      ],
+      "gender": "Female",
+      "age": 18,
+      "hometown": "Daito Ward, Kamihama City",
+      "occupation": "High School Senior & Part-Time Worker",
+      "quote": "I'll unite the underdogs in this house to overthrow anyone abusing their power—and if someone crosses my allies, I won't hesitate to read their true intentions.",
+      "personality": "Charismatic",
+      "archetype": "Leader",
+      "stats": {
+        "physical": 6,
+        "mental": 7,
+        "stamina": 6,
+        "charisma": 6,
+        "temper": 2,
+        "luck": 3
+      },
+      "traits": [
+        0.85,
+        0.9,
+        0.75,
+        0.95,
+        0.6,
+        0.35,
+        0.8,
+        -0.8
+      ],
+      "disableShowmances": false,
+      "attractedTo": [
+        "Female"
+      ]
+    },
+    {
+      "file": "Juri Oba.png",
+      "name": [
+        "Juri",
+        "",
+        "Oba"
+      ],
+      "gender": "Female",
+      "age": 16,
+      "hometown": "Ryuugasaki Ward, Futatsugi City",
+      "occupation": "High School Freshman",
+      "quote": "Strategy? Please. I'm just here to win every physical comp, keep my real ones safe, and torch anyone stupid enough to put my name on the block.",
+      "personality": "Aggressive",
+      "archetype": "Firecracker",
+      "stats": {
+        "physical": 8,
+        "mental": 3,
+        "stamina": 7,
+        "charisma": 4,
+        "temper": 6,
+        "luck": 2
+      },
+      "traits": [
+        -0.65,
+        -0.85,
+        0.85,
+        0.75,
+        -0.7,
+        0.6,
+        -0.4,
+        -0.95
+      ],
+      "disableShowmances": false,
+      "attractedTo": [
+        "Female"
+      ]
+    },
+    {
+      "file": "Ao Kasane.png",
+      "name": [
+        "Ao",
+        "",
+        "Kasane"
+      ],
+      "gender": "Female",
+      "age": 14,
+      "hometown": "Janomiya Ward, Futatsugi City",
+      "occupation": "Middle School Student",
+      "quote": "Everyone thinks this game is won in competitions, so I'll let them take the spotlight while I quietly poison their alliances from the shadows.",
+      "personality": "Manipulative",
+      "archetype": "Mastermind",
+      "stats": {
+        "physical": 4,
+        "mental": 8,
+        "stamina": 5,
+        "charisma": 5,
+        "temper": 4,
+        "luck": 4
+      },
+      "traits": [
+        -0.55,
+        0.45,
+        0.65,
+        -0.3,
+        0.75,
+        -0.8,
+        0.6,
+        -0.65
+      ],
+      "disableShowmances": false,
+      "attractedTo": [
+        "Female"
+      ]
+    },
+    {
+      "file": "Hikaru Kirari.png",
+      "name": [
+        "Hikaru",
+        "",
+        "Kirari"
+      ],
+      "gender": "Female",
+      "age": 13,
+      "hometown": "Futatsugi City",
+      "occupation": "Middle School Student",
+      "quote": "I'm not here to call the shots—I'm looking for a strong leader I can pledge my loyalty to, win competitions for, and shield all the way to the finale.",
+      "personality": "Reliable",
+      "archetype": "Loyal Ally",
+      "stats": {
+        "physical": 7,
+        "mental": 3,
+        "stamina": 7,
+        "charisma": 4,
+        "temper": 3,
+        "luck": 6
+      },
+      "traits": [
+        0.75,
+        0.85,
+        0.9,
+        0.7,
+        -0.55,
+        0.45,
+        -0.4,
+        0.6
+      ],
+      "disableShowmances": false,
+      "attractedTo": [
+        "Female"
+      ]
+    },
+    {
+      "file": "Yuna Kureha.png",
+      "name": [
+        "Yuna",
+        "",
+        "Kureha"
+      ],
+      "gender": "Female",
+      "age": 16,
+      "hometown": "Futatsugi City",
+      "occupation": "High School Student",
+      "quote": "A house full of smiling faces is just a battlefield in disguise. I'll play the sweet mediator until the time comes to collect every debt owed to my allies.",
+      "personality": "Strategic",
+      "archetype": "Dictator",
+      "stats": {
+        "physical": 6,
+        "mental": 7,
+        "stamina": 5,
+        "charisma": 6,
+        "temper": 4,
+        "luck": 2
+      },
+      "traits": [
+        -0.45,
+        0.7,
+        0.9,
+        0.65,
+        0.85,
+        -0.6,
+        -0.85,
+        -0.95
+      ],
+      "disableShowmances": false,
+      "attractedTo": [
+        "Female"
+      ]
+    },
+    {
+      "file": "Kagome Satori.png",
+      "name": [
+        "Kagome",
+        "",
+        "Satori"
+      ],
+      "gender": "Female",
+      "age": 14,
+      "hometown": "Kamihama City",
+      "occupation": "Middle School Student & Chronicler",
+      "quote": "Everyone's busy chasing power, while I'm taking notes on every promise made in this house—because in the end, the person who controls the story controls the jury.",
+      "personality": "Reserved",
+      "archetype": "Reporter",
+      "stats": {
+        "physical": 3,
+        "mental": 7,
+        "stamina": 4,
+        "charisma": 6,
+        "temper": 3,
+        "luck": 7
+      },
+      "traits": [
+        0.7,
+        0.85,
+        0.8,
+        0.75,
+        0.55,
+        -0.5,
+        0.65,
+        0.45
+      ],
+      "disableShowmances": false,
+      "attractedTo": [
+        "Female"
+      ]
+    },
+    {
+      "file": "Sunao Toki.png",
+      "name": [
+        "Sunao",
+        "",
+        "Toki"
+      ],
+      "gender": "Female",
+      "age": 14,
+      "hometown": "Kirimine Village",
+      "occupation": "Middle School Student & Shrine Attendant",
+      "quote": "A polite smile opens more doors than a loud voice ever could. I'll play the helpful support player, keep everyone calm, and quietly strike when my allies need an opening.",
+      "personality": "Cooperative",
+      "archetype": "Peacemaker",
+      "stats": {
+        "physical": 5,
+        "mental": 6,
+        "stamina": 6,
+        "charisma": 6,
+        "temper": 3,
+        "luck": 4
+      },
+      "traits": [
+        0.85,
+        0.8,
+        0.9,
+        0.75,
+        0.55,
+        -0.45,
+        -0.5,
+        0.4
+      ],
+      "disableShowmances": false,
+      "attractedTo": [
+        "Female"
+      ]
+    },
+    {
+      "file": "Chiharu Hiroe.png",
+      "name": [
+        "Chiharu",
+        "",
+        "Hiroe"
+      ],
+      "gender": "Female",
+      "age": 14,
+      "hometown": "Kirimine Village",
+      "occupation": "Middle School Student & Amateur Sleuth",
+      "quote": "You can lie to the cameras, and you can lie to the alliance, but you can't hide a dirty secret from my nose—case closed!",
+      "personality": "Courageous",
+      "archetype": "Hero",
+      "stats": {
+        "physical": 6,
+        "mental": 5,
+        "stamina": 6,
+        "charisma": 5,
+        "temper": 4,
+        "luck": 4
+      },
+      "traits": [
+        0.9,
+        0.85,
+        0.8,
+        0.65,
+        -0.55,
+        0.45,
+        -0.4,
+        0.75
+      ],
+      "disableShowmances": false,
+      "attractedTo": [
+        "Female"
+      ]
+    },
+    {
+      "file": "Shizuka Tokime.png",
+      "name": [
+        "Shizuka",
+        "",
+        "Tokime"
+      ],
+      "gender": "Female",
+      "age": 15,
+      "hometown": "Tokime Village, Kirimine County",
+      "occupation": "Clan Head & Homeschooled Student",
+      "quote": "I may be new to modern games and city ways, but I will shoulder every burden with honor, stand by my clan, and cut down anyone who threatens peace.",
+      "personality": "Courageous",
+      "archetype": "Hero",
+      "stats": {
+        "physical": 7,
+        "mental": 5,
+        "stamina": 7,
+        "charisma": 5,
+        "temper": 2,
+        "luck": 4
+      },
+      "traits": [
+        0.85,
+        0.9,
+        0.95,
+        0.8,
+        -0.65,
+        0.7,
+        -0.55,
+        0.75
+      ],
+      "disableShowmances": false,
+      "attractedTo": [
+        "Female"
+      ]
+    },
+    {
+      "file": "Sakuya Suzuka.png",
+      "name": [
+        "Sakuya",
+        "",
+        "Suzuka"
+      ],
+      "gender": "Female",
+      "age": 17,
+      "hometown": "Futatsugi City",
+      "occupation": "High School Student & Track Athlete",
+      "quote": "I'm treating this house like a long-distance relay—I'll outrun everyone in the physical comps, pace myself through the drama, and sprint straight to the finish line!",
+      "personality": "Energetic",
+      "archetype": "Athlete",
+      "stats": {
+        "physical": 8,
+        "mental": 3,
+        "stamina": 7,
+        "charisma": 6,
+        "temper": 3,
+        "luck": 3
+      },
+      "traits": [
+        0.8,
+        0.75,
+        0.85,
+        0.7,
+        -0.55,
+        -0.4,
+        0.65,
+        0.5
+      ],
+      "disableShowmances": false,
+      "attractedTo": [
+        "Female"
+      ]
+    },
+    {
+      "file": "Ranka Chizu.png",
+      "name": [
+        "Ranka",
+        "",
+        "Chizu"
+      ],
+      "gender": "Female",
+      "age": 14,
+      "hometown": "Futatsugi City",
+      "occupation": "Middle School Student & Gamer",
+      "quote": "Think of this house as one giant arcade cabinet—I know every cheat code, I hate losing more than anyone here, and I'm about to speedrun my way to the finale.",
+      "personality": "Competitive",
+      "archetype": "Chaos Agent",
+      "stats": {
+        "physical": 5,
+        "mental": 5,
+        "stamina": 5,
+        "charisma": 4,
+        "temper": 7,
+        "luck": 4
+      },
+      "traits": [
+        -0.5,
+        -0.75,
+        0.65,
+        0.7,
+        -0.6,
+        0.85,
+        -0.45,
+        -0.55
+      ],
+      "disableShowmances": false,
+      "attractedTo": [
+        "Female"
+      ]
     }
   ]
 }
