@@ -2094,6 +2094,489 @@
       "attractedTo": [
         "Female"
       ]
+    },
+    {
+      "file": "Chizuru.png",
+      "name": [
+        "Chizuru",
+        "",
+        ""
+      ],
+      "gender": "Female",
+      "age": 15,
+      "hometown": "Soma Province",
+      "occupation": "Bandit Chieftain's Daughter & Battle Shamaness",
+      "quote": "I've spent my life taking from the greedy to protect the weak. Let the houseguests hoard their power—I'll strike fast, redistribute the targets, and shield the one person I care about most.",
+      "personality": "Courageous",
+      "archetype": "Renegade",
+      "stats": {
+        "physical": 7,
+        "mental": 5,
+        "stamina": 6,
+        "charisma": 5,
+        "temper": 4,
+        "luck": 3
+      },
+      "traits": [
+        0.85,
+        0.8,
+        0.9,
+        0.65,
+        -0.55,
+        0.75,
+        -0.7,
+        -0.65
+      ],
+      "disableShowmances": false,
+      "attractedTo": [
+        "Female"
+      ]
+    },
+    {
+      "file": "Mikoto Sena.png",
+      "name": [
+        "Mikoto",
+        "",
+        "Sena"
+      ],
+      "gender": "Female",
+      "age": 15,
+      "hometown": "Daito Ward, Kamihama City",
+      "occupation": "Middle School Student (Daito Academy)",
+      "quote": "A sweet smile makes everyone drop their guard—and by the time they realize my whispers have rewritten their entire reality, I'll already be holding the winning reflection.",
+      "personality": "Manipulative",
+      "archetype": "Spinmaster",
+      "stats": {
+        "physical": 4,
+        "mental": 8,
+        "stamina": 5,
+        "charisma": 7,
+        "temper": 3,
+        "luck": 3
+      },
+      "traits": [
+        -0.8,
+        0.65,
+        -0.85,
+        0.75,
+        -0.9,
+        -0.6,
+        0.7,
+        -0.75
+      ],
+      "disableShowmances": false,
+      "attractedTo": [
+        "Female"
+      ]
+    },
+    {
+      "file": "Tsuyu Mizuna.png",
+      "name": [
+        "Tsuyu",
+        "",
+        "Mizuna"
+      ],
+      "gender": "Female",
+      "age": 16,
+      "hometown": "Mizuna Village, Soma Province",
+      "occupation": "Shrine Maiden & Battle Shamaness",
+      "quote": "A shrine maiden serves as a bridge between worlds, and in this house, I'll connect the right allies while quietly deflecting every curse aimed at the person I swore to protect.",
+      "personality": "Calm",
+      "archetype": "Mystic",
+      "stats": {
+        "physical": 6,
+        "mental": 6,
+        "stamina": 5,
+        "charisma": 6,
+        "temper": 3,
+        "luck": 4
+      },
+      "traits": [
+        0.85,
+        0.9,
+        0.8,
+        0.75,
+        0.6,
+        -0.5,
+        0.65,
+        -0.6
+      ],
+      "disableShowmances": false,
+      "attractedTo": [
+        "Female"
+      ]
+    },
+    {
+      "file": "Hinano Miyako.png",
+      "name": [
+        "Hinano",
+        "",
+        "Miyako"
+      ],
+      "gender": "Female",
+      "age": 18,
+      "hometown": "Chūō Ward, Kamihama City",
+      "occupation": "High School Senior & Chemistry Club President",
+      "quote": "Do NOT call me a kid—I'm the senior chemist in this house! While everyone else reacts blindly, I'll mix the right alliances, trigger a chain reaction, and blow their games sky-high.",
+      "personality": "Witty",
+      "archetype": "Scientist",
+      "stats": {
+        "physical": 4,
+        "mental": 8,
+        "stamina": 4,
+        "charisma": 6,
+        "temper": 5,
+        "luck": 3
+      },
+      "traits": [
+        0.8,
+        0.75,
+        0.85,
+        0.7,
+        -0.55,
+        0.65,
+        -0.6,
+        0.55
+      ],
+      "disableShowmances": false,
+      "attractedTo": [
+        "Female"
+      ]
+    },
+    {
+      "file": "Ikumi Makino.png",
+      "name": [
+        "Ikumi",
+        "",
+        "Makino"
+      ],
+      "gender": "Female",
+      "age": 19,
+      "hometown": "Kōshō Ward, Kamihama City",
+      "occupation": "Maid Cafe Server",
+      "quote": "A true maid never breaks character—I'll serve up smiles, keep all eyes on my stage, and sweep any messy alliances right out the door before they even notice!",
+      "personality": "Energetic",
+      "archetype": "Idol",
+      "stats": {
+        "physical": 4,
+        "mental": 5,
+        "stamina": 6,
+        "charisma": 8,
+        "temper": 3,
+        "luck": 4
+      },
+      "traits": [
+        0.85,
+        0.75,
+        0.8,
+        -0.55,
+        0.65,
+        -0.65,
+        0.6,
+        0.5
+      ],
+      "disableShowmances": false,
+      "attractedTo": [
+        "Female"
+      ]
+    },
+    {
+      "file": "Shizuku Hozumi.png",
+      "name": [
+        "Shizuku",
+        "",
+        "Hozumi"
+      ],
+      "gender": "Female",
+      "age": 16,
+      "hometown": "Sankyō Ward, Kamihama City",
+      "occupation": "High School Freshman & Waitress",
+      "quote": "I've wandered across plenty of places without ever really fitting in, so no one in this house will ever know where I'm stepping next—I'll slip between alliances until I finally find where I belong.",
+      "personality": "Aloof",
+      "archetype": "Wanderer",
+      "stats": {
+        "physical": 6,
+        "mental": 5,
+        "stamina": 6,
+        "charisma": 4,
+        "temper": 3,
+        "luck": 6
+      },
+      "traits": [
+        0.7,
+        -0.55,
+        0.65,
+        -0.65,
+        0.6,
+        -0.6,
+        0.55,
+        -0.5
+      ],
+      "disableShowmances": false,
+      "attractedTo": [
+        "Female",
+        "Male"
+      ]
+    },
+    {
+      "file": "Karin Misono.png",
+      "name": [
+        "Karin",
+        "",
+        "Misono"
+      ],
+      "gender": "Female",
+      "age": 14,
+      "hometown": "Sakae Ward, Kamihama City",
+      "occupation": "Middle School Student & Aspiring Manga Artist",
+      "quote": "Trick or treat! While everyone's busy guarding their alliances, Phantom Thief Magical Karin is going to swipe the Power of Veto right out from under their noses!",
+      "personality": "Playful",
+      "archetype": "Klutz",
+      "stats": {
+        "physical": 4,
+        "mental": 4,
+        "stamina": 5,
+        "charisma": 6,
+        "temper": 4,
+        "luck": 7
+      },
+      "traits": [
+        0.85,
+        0.7,
+        0.75,
+        -0.55,
+        -0.65,
+        0.65,
+        -0.6,
+        0.6
+      ],
+      "disableShowmances": false,
+      "attractedTo": [
+        "Female"
+      ]
+    },
+    {
+      "file": "Sudachi Sawa.png",
+      "name": [
+        "Sudachi",
+        "",
+        "Sawa"
+      ],
+      "gender": "Female",
+      "age": 12,
+      "hometown": "Mizuna Ward, Kamihama City",
+      "occupation": "Elementary School Student & Street Performer",
+      "quote": "You don't need words to read a room—while everyone else talks themselves onto the block, I'll stay quiet, let my little bird whisper their secrets, and slip right past the vote.",
+      "personality": "Reserved",
+      "archetype": "Wallflower",
+      "stats": {
+        "physical": 4,
+        "mental": 5,
+        "stamina": 5,
+        "charisma": 4,
+        "temper": 3,
+        "luck": 9
+      },
+      "traits": [
+        0.85,
+        0.75,
+        0.8,
+        0.7,
+        -0.55,
+        -0.65,
+        0.65,
+        0.5
+      ],
+      "disableShowmances": false,
+      "attractedTo": [
+        "Female"
+      ]
+    },
+    {
+      "file": "Yozuru Sasame.png",
+      "name": [
+        "Yozuru",
+        "",
+        "Sasame"
+      ],
+      "gender": "Female",
+      "age": 16,
+      "hometown": "Kamihama City",
+      "occupation": "Coordinator Assistant & Freelance Worker",
+      "quote": "I don't really feel anger, fear, or attachment—which means while everyone else lets paranoia ruin their game, I'll calmly carve away the obstacles blocking my master and Sudachi.",
+      "personality": "Stoic",
+      "archetype": "Enigma",
+      "stats": {
+        "physical": 7,
+        "mental": 6,
+        "stamina": 6,
+        "charisma": 3,
+        "temper": 2,
+        "luck": 6
+      },
+      "traits": [
+        0.75,
+        0.85,
+        0.7,
+        -0.55,
+        0.65,
+        -0.75,
+        -0.65,
+        0.55
+      ],
+      "disableShowmances": false,
+      "attractedTo": [
+        "Female"
+      ]
+    },
+    {
+      "file": "Livia Medeiros.png",
+      "name": [
+        "Livia",
+        "",
+        "Medeiros"
+      ],
+      "gender": "Female",
+      "age": 20,
+      "hometown": "Kamihama City (Nomadic)",
+      "occupation": "Traveling Coordinator & Mentor",
+      "quote": "Every soul in this house carries a little impurity—I'll be the gentle counselor everyone confides in, adjust their alliances when they're desperate, and quietly guide the game from behind the curtain.",
+      "personality": "Mysterious",
+      "archetype": "Fixer",
+      "stats": {
+        "physical": 3,
+        "mental": 8,
+        "stamina": 5,
+        "charisma": 7,
+        "temper": 2,
+        "luck": 5
+      },
+      "traits": [
+        0.75,
+        0.85,
+        -0.55,
+        0.8,
+        0.7,
+        -0.75,
+        0.65,
+        -0.65
+      ],
+      "disableShowmances": false,
+      "attractedTo": [
+        "Female",
+        "Male"
+      ]
+    },
+    {
+      "file": "Mikage Yakumo.png",
+      "name": [
+        "Mikage",
+        "",
+        "Yakumo"
+      ],
+      "gender": "Female",
+      "age": 12,
+      "hometown": "Daito Ward, Kamihama City",
+      "occupation": "Elementary School Student (6th Grade)",
+      "quote": "Everyone in this house acts like we're enemies, so I'm going to march to my own beat, make everyone my best friend, and erase all the bad vibes before anyone gets evicted!",
+      "personality": "Friendly",
+      "archetype": "Sunshine",
+      "stats": {
+        "physical": 5,
+        "mental": 4,
+        "stamina": 5,
+        "charisma": 7,
+        "temper": 4,
+        "luck": 5
+      },
+      "traits": [
+        0.85,
+        0.8,
+        0.9,
+        0.75,
+        -0.5,
+        0.7,
+        -0.6,
+        0.65
+      ],
+      "disableShowmances": false,
+      "attractedTo": [
+        "Female"
+      ]
+    },
+    {
+      "file": "Nayuta Satomi.png",
+      "name": [
+        "Nayuta",
+        "",
+        "Satomi"
+      ],
+      "gender": "Female",
+      "age": 15,
+      "hometown": "Takarazaki City",
+      "occupation": "Middle School Student & Folklore Researcher",
+      "quote": "Every house has hidden truths buried beneath polite smiles—I'll investigate every rumor, verify the facts with my own eyes, and expose anyone standing between me and the finale.",
+      "personality": "Stubborn",
+      "archetype": "Analyst",
+      "stats": {
+        "physical": 4,
+        "mental": 7,
+        "stamina": 5,
+        "charisma": 6,
+        "temper": 4,
+        "luck": 4
+      },
+      "traits": [
+        0.85,
+        0.8,
+        0.75,
+        -0.55,
+        0.7,
+        -0.65,
+        0.65,
+        0.55
+      ],
+      "disableShowmances": false,
+      "attractedTo": [
+        "Female"
+      ]
+    },
+    {
+      "file": "Asahi Miura.png",
+      "name": [
+        "Asahi",
+        "",
+        "Miura"
+      ],
+      "gender": "Female",
+      "age": 16,
+      "hometown": "Yukuni City",
+      "occupation": "High School Student & Hunter",
+      "quote": "A good hunter doesn't waste bullets or chatter—I'll keep my sights steady from cover, let the noisy players expose themselves, and take my shot only when the target is locked in.",
+      "personality": "Stoic",
+      "archetype": "Lone Wolf",
+      "stats": {
+        "physical": 6,
+        "mental": 6,
+        "stamina": 6,
+        "charisma": 4,
+        "temper": 3,
+        "luck": 5
+      },
+      "traits": [
+        0.85,
+        0.8,
+        0.75,
+        -0.55,
+        0.65,
+        -0.6,
+        0.6,
+        0.5
+      ],
+      "disableShowmances": false,
+      "attractedTo": [
+        "Female"
+      ]
     }
   ]
 }
